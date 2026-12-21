@@ -11,7 +11,7 @@
 
 ## Vehicles and work modes
 
-**Fleet** brings together ships, ground vehicles, suits and gravlev vehicles. The development catalog adds 53 vehicle entries using 40 original hologram designs. Some editions share artwork. The local simulator supports **Fleet → Ground → Greycat ROC → Test vehicle**. Use **Next phase** twice to reach mining. Try the Prospector or Vulture for ship-based examples.
+**Fleet** brings together ships, ground vehicles, suits and gravlev vehicles. The development catalog adds 53 vehicle entries using 40 original hologram designs. Some editions share artwork. Open **Fleet → Ships** to inspect the Origin M60. Select the **MISC Prospector → Test this ship** and press **Next phase** twice to reach mining. Try a Drake Vulture for salvage. Use the **Ground** or **Gravlev** filter for a test drive.
 
 When the game reports mining or salvage mode, Starlemetry times that mode, including idle time. Work mode can appear for a crew seat with limited data. The SDK does not supply ore yield, rock charge, laser intensity or recovered material totals. Pin km/h, door or lock state, lights, seat mode or time in mode under **Vehicle**.
 
