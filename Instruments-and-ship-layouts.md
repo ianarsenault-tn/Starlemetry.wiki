@@ -6,16 +6,17 @@
 4. Remove a pin with **×**. Pin it again to put it last. Choose **Done** after the saved message appears.
 5. Fly the ship again to restore its layout. To prepare another class in advance, choose it under **Layout** and use **Save layout**.
 
-![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.2/docs/screenshots/ship-layout.jpg)
+![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/ship-layout.jpg)
 
 **Reset to auto** clears the selected pins. **Use shared layout → Remove layout?** removes just that ship’s override. Variants can have separate layouts even when the hologram is shared. The reported class and aliases select the profile. Personal ship names do not create separate profiles.
 
-## Reading groups in Beta 2
+## Reading groups in Beta 3 Preview 1
 
 | Group | Available information |
 | --- | --- |
 | Flight | Speed, G load and peak, boost, cruise, limiter, G-Safe, coupled state, hydrogen, estimated burn and endurance, quantum fuel, gear, VTOL, heading, radar, vertical speed, estimated closure and air density |
-| Combat | Shields, weakest face, estimated recharge and time to full, ship health, ready weapons, individual slots, decoys and noise |
+| Combat | Shields, weakest face, estimated recharge and time to full, ship health, two-second shield and health changes, ready weapons, individual slots, decoys and noise |
+| Vehicle | Speed in km/h, door and lock state, exterior lights, seat mode and time in mode |
 | Mission | Tracked contract, objective, progress, deadline, estimated time remaining after a jump, ETA and range |
 | Vitals | Health, blood oxygen, pulse, temperature, hunger, hydration, radiation, atmosphere, exterior temperature, gravity and pressure |
 | Performance | Client and server FPS, ping, packet loss, GPU frame time and VRAM use and budget. Enable optional debug statistics in the game. |

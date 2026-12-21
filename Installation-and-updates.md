@@ -1,6 +1,6 @@
-## Download Windows Beta 2
+## Download Windows Beta 3 Preview 1
 
-**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.2/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.2/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.2) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
+**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.1/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.1/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.1) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
 
 Starlemetry is a portable Windows application. The ZIP contains the launcher, runtime, model library and offline guide. The source archives on GitHub omit the application binaries and models.
 
@@ -20,7 +20,7 @@ Starlemetry is a portable Windows application. The ZIP contains the launcher, ru
 4. Move the dashboard to your chosen screen, press **F** for full screen and select **Test flight**. Try **Next phase**. Choose **End test** to return to the atlas.
 5. Follow [[Connecting to Star Citizen]] for live data. **Flight settings → Open the user guide** works offline too.
 
-![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.2/docs/screenshots/first-launch.jpg)
+![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/first-launch.jpg)
 
 ### Verify your download
 
@@ -30,7 +30,7 @@ The beta is unsigned. Follow your Windows security policy. To check the download
 (Get-FileHash .\Starlemetry-Windows-x64.zip -Algorithm SHA256).Hash
 ```
 
-Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Beta 2 only**, the SHA-256 is `94b5e1ecc0f135c571b1a51557cece2549c1b6af729819f3acaf70d1527c75e7`.
+Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Beta 3 Preview 1 only**, the SHA-256 is `2bb471b5b9d50b4b72bc81dbfac12df634cdc7887f4d2feb31ae1b3c8d2b502d`.
 
 ### Update or uninstall
 

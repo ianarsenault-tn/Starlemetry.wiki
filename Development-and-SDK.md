@@ -2,14 +2,14 @@
 
 The Windows launcher hosts the local dashboard and uses CIG’s generated gRPC client. The bridge filters incoming frames, the dashboard selects instruments and artwork, and the optional recorder writes a local series of samples. Live sessions, simulations and replays share the same display logic.
 
-| Component | Source for Beta 2 |
+| Component | Source for Beta 3 Preview 1 |
 | --- | --- |
-| Local Windows bridge | [Program.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/bridge/Program.cs) |
-| Flight recorder | [FlightRecorder.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/bridge/FlightRecorder.cs) |
-| Mode selection and destinations | [flight.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/studio/flight.js) |
-| Adaptive instrument strip | [instruments.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/studio/instruments.js) |
-| Replays and events | [recordings.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/studio/recordings.js) |
-| Model sources and scope | [SOURCES.md](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/SOURCES.md) |
+| Local Windows bridge | [Program.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/bridge/Program.cs) |
+| Flight recorder | [FlightRecorder.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/bridge/FlightRecorder.cs) |
+| Mode selection and destinations | [flight.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/studio/flight.js) |
+| Adaptive instrument strip | [instruments.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/studio/instruments.js) |
+| Replays and events | [recordings.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/studio/recordings.js) |
+| Model sources and scope | [SOURCES.md](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/SOURCES.md) |
 
 ## Official SDK references
 
@@ -19,8 +19,8 @@ The Windows launcher hosts the local dashboard and uses CIG’s generated gRPC c
 
 ## Reproduce the public build
 
-Start with the [Beta 2 build guide](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/docs/BUILD.md). The matching release ZIP supplies 415 GLBs and both comparison reports. Work in a clean checkout at the same tag, restore those resources and use Python 3.11+, Node.js with npm, Chrome and .NET 10. The guide lists simulator, browser and packaging checks.
+Start with the [Beta 3 Preview 1 build guide](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/docs/BUILD.md). The matching release ZIP supplies 455 GLBs and both comparison reports. Work in a clean checkout at the same tag, restore those resources and use Python 3.11+, Node.js with npm, Chrome and .NET 10. The guide lists simulator, browser and packaging checks.
 
 For a contribution, explain the player task, list affected modes, document SDK fields and describe behavior when a reading is missing. Use synthetic samples. Keep real session files and secrets out of pull requests. Include before and after screenshots for visible changes.
 
-[Technical reference](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/REFERENCE.md) · [Notices](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/docs/NOTICE.md) · [SDK terms](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/sdk/LICENSE) · [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) · [Issues](https://github.com/ianarsenault-tn/Starlemetry/issues)
+[Technical reference](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/REFERENCE.md) · [Notices](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/docs/NOTICE.md) · [SDK terms](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/sdk/LICENSE) · [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) · [Issues](https://github.com/ianarsenault-tn/Starlemetry/issues)

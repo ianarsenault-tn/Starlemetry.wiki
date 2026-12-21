@@ -16,10 +16,14 @@ The **reported target** and **displayed model** can differ. For example, **Wiley
 
 If the target is missing or ambiguous, Starlemetry can clear the model. Use **Diagnostics → Unmatched** to compare destination name, record ID and atlas match. Include the system and exact destination in an [issue](https://github.com/ianarsenault-tn/Starlemetry/issues) if you know the right match.
 
-## Explore ships
+![Wiley Flats uses the Wala moon model during travel](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/surface.jpg)
 
-In Beta 2, use **Ships → Test this ship** to rehearse with a particular ship. Search by model name or class ID, then choose **3D**, **Top** or **Side**. Use **Ship systems → Inspect** from a flight. The reported class takes priority over name aliases.
+## Explore ships and vehicles
 
-The beta has 178 holographic spacecraft models, with shared artwork for some variants. A generic outline indicates an unknown class. **Diagram only** means a class matched but the renderer could not show its model. Shield arcs follow the available face layout. The SDK reports overall health without identifying individual impact points.
+Use **Fleet → Test this ship** to rehearse with a particular ship. Search by model name or class ID, then choose **3D**, **Top** or **Side**. Use **Ship systems → Inspect** from a flight. The reported class takes priority over name aliases.
 
-For specific model references, see [sources and coverage](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/SOURCES.md) and the station and ship comparisons bundled in Resources. The expanded **Fleet** browser is covered in [[Release preview]].
+![Origin M60 in the Fleet browser](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/fleet.jpg)
+
+Use the **Ground** or **Gravlev** filter to pick a vehicle and choose **Test vehicle**. There are 178 spacecraft holograms and 40 additional ground, suit and gravlev designs. Some variants share artwork. A generic outline indicates an unknown class. **Diagram only** means a class matched but the renderer could not show its model. Shield arcs follow the available face layout. The SDK reports overall health without identifying individual impact points.
+
+For specific model references, see [sources and coverage](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.1/SOURCES.md) and the station and ship comparisons bundled in Resources. The expanded **Fleet** browser is covered in [[Release preview]].

@@ -1,8 +1,8 @@
 **Starlemetry** puts Star Citizen telemetry on a second screen. It runs on your Windows gaming PC, reads the official telemetry stream and leaves the game controls to you.
 
-[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.2/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.2) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
+[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.1/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.1) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 
-![A simulated quantum jump in the Windows beta](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.2/docs/screenshots/quantum.jpg)
+![A simulated Origin M60 flight to Port Tressler in Beta 3 Preview 1](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/quantum.jpg)
 
 ## First flight
 
@@ -24,7 +24,7 @@
 | Capture a session and review a landing | [[Recording and replay]] |
 | Investigate missing readings or a blank model | [[Diagnostics and troubleshooting]] |
 | Find local files and understand data handling | [[Privacy and storage]] |
-| See what is being developed | [[Release preview]] |
+| Explore Beta 3 Preview 1 | [[Release preview]] |
 | Build from source or report an issue | [[Development and SDK]] |
 
-This wiki describes **Windows Beta 2** for Star Citizen Alpha 5.0.0. The **Release preview** page covers features in development. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+This wiki describes **Windows Beta 3 Preview 1** for Star Citizen Alpha 5.0.0. The [[Release preview]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
