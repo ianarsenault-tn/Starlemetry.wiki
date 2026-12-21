@@ -1,0 +1,29 @@
+## Is the connection working?
+
+Press **D** in the dashboard. **Fresh frames** should increase. Stream rate measures new telemetry updates over two seconds. The game normally provides about 20 updates per second. This is separate from rendering FPS.
+
+| Signal | Meaning |
+| --- | --- |
+| Frame age | Time since a new update reached the launcher |
+| Repeated | Duplicate sequence numbers skipped by the recorder. A jump in sequence numbers alone does not show a dropped update. |
+| Gaps | Pauses of 250 ms through 2 s between fresh deliveries to the launcher |
+| Viewer gap | An update reached the launcher but this dashboard tab missed it |
+| Signal lost | No fresh sequence for over two seconds or an interrupted stream. Recovery logs once when readings return. |
+| Unmatched | A named target could not be resolved in the atlas. Missing names, distance or ETA have separate explanations. |
+
+## Common fixes
+
+| Symptom | First thing to check |
+| --- | --- |
+| No tab or **Bridge offline** | Use the whole current address from the launcher window on the same PC. Restart the executable if the launcher has closed. |
+| **Waiting** | Start the game and check **Local Services Access → Local Only** and **Game Telemetry → Yes**. The launcher retries automatically. |
+| **Check key** | Copy the current Game Telemetry Passphrase. Regenerating it disconnects existing sessions. |
+| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.2) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.2/sdk/SDK_VERSION.md). |
+| No ship instruments | In Beta 2, pilot a spacecraft, finish any test or replay and check the selected profile with **I**. |
+| Empty readings | The seat, game version or debug settings may omit a channel. A dash may also mean an estimate needs a longer sample. |
+| Blank 3D view | Extract the entire ZIP, keep Resources next to the executable and verify WebGL 2 and browser graphics acceleration. |
+| Unexpected landing view | Check gear state and radar height. Select **Auto view** to clear a manual override. |
+| Missing audio | Enable callouts in Flight settings, test tones and check the browser tab’s mute state. Replays stay silent. |
+| A recording fails to save | Cancel exit, check disk space and folder access, then inspect Saved flights. Preserve any partial file. |
+
+For a report, include the Starlemetry release, game build, browser, seat, vehicle, observed behavior and a short reproduction. Redact passphrases and identifying information. [Open an issue](https://github.com/ianarsenault-tn/Starlemetry/issues/new) for reproducible bugs or use [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) for questions.
