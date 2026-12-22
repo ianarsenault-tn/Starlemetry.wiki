@@ -1,6 +1,6 @@
 Press **M** in Starlemetry or click the orbit icon next to the Action Deck. The map works offline. Connect to Star Citizen to use **Follow**. Screenshots here use simulated readings.
 
-![Simulated flight from microTech to Wiley Flats with a separate waypoint at Lorville](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/star-map.jpg)
+![Simulated flight from microTech to Wiley Flats with a separate waypoint at Lorville](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/star-map.jpg)
 
 ## Plan a stop while you fly
 
@@ -11,9 +11,17 @@ Press **M** in Starlemetry or click the orbit icon next to the Action Deck. The 
 
 ## Search for a surface site
 
-Select a planet or moon and choose **POIs**. A **Mapped** entry rotates the globe to its approximate latitude and longitude. Search **Wiley Flats** for an example. For a shared name, check the parent world and system. The directory contains 531 surface locations, including 139 with approximate coordinates.
+Open a planet or moon and use **All POIs** in the top right. The counter shows the number of mapped locations on that body. Switch pins off for a clear view. The POI list, selection and personal waypoint stay available. The switch applies to other worlds until you reload or close this tab.
 
-![Follow mode centered on Wiley Flats on Wala](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/surface-map.jpg)
+Select a pin or choose **POIs** and select a name. The panel below the globe shows details about the location. **Mapped** sites rotate into view. When available, the map shows approximate latitude, longitude and surface distance to a nearby landmark. This distance is measured between sites, independently of your ship. Rotate for the far side and zoom in to separate nearby labels.
+
+Try **Area18** on ArcCorp, then **Wiley Flats** on its moon Wala. Choose **All POIs** to compare each view with the pins hidden. For shared names, check the parent world and system.
+
+![ArcCorp showing Area18 and the All POIs switch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/area18.jpg)
+
+The surface directory contains **531 sites** across 25 bodies. **489** have approximate positions. The remaining 42 are **Area only**. Some locations are hidden on the in-game map and may be unavailable for travel. In 0.7, twelve security centers moved from Calliope to microTech after checking their positions against each body's radius.
+
+![Follow mode centered on Wiley Flats on Wala](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/surface-map.jpg)
 
 ## Explore an orbit
 
@@ -21,13 +29,13 @@ Use **Nearby** for moons and stations. Select **Markers** for OM-1 through OM-6.
 
 Choose **Lagrange** to inspect L1 through L5. Select a point, then its station in the list. The map links 27 indexed stations. **Reference only** means there is no station linked to that point. The diagrams, including those for moons, illustrate geometry. A reference point may be unavailable as an in-game jump target.
 
-![Lagrange diagram and named stations around microTech](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/lagrange.jpg)
+![Lagrange diagram and named stations around microTech](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/lagrange.jpg)
 
 ## Find a station facility
 
 Search for **Port Tressler** and select **POIs**. Pick the clinic, Cargo Center or another facility to set a reminder. The directory covers 50 facilities across 41 stations. **Area only** opens the station or world without assigning a room or a surface coordinate.
 
-![Port Tressler model with its facility directory](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/station-map.jpg)
+![Port Tressler model with its facility directory](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/station-map.jpg)
 
 ## Controls and accuracy
 
@@ -35,10 +43,11 @@ Search for **Port Tressler** and select **POIs**. Pick the clinic, Cargo Center 
 | --- | --- |
 | Drag or arrow keys | Rotate the view |
 | Scroll, pinch, **+** or **−** | Zoom |
+| **All POIs** | Show or hide surface pins |
 | **R** | Reset the camera |
 | Path at the top or back arrow | Return to a wider view |
 | **M** or **Escape** | Return to the dashboard |
 
 The [SDK location hierarchy](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/api/sc-game-telemetry-v1/messages/actorlocation/) identifies an area. Orbit spacing and route lines are schematic. Times and remaining distances come from the [quantum travel stream](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/api/sc-game-telemetry-v1/messages/vehiclequantumtravel/) when available. The map does not calculate a precise player position or share it with other players.
 
-See [[Connecting to Star Citizen]], [[Diagnostics and troubleshooting]] and [map sources](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.6/SOURCES.md#star-map-data-in-06).
+See [[Connecting to Star Citizen]], [[Diagnostics and troubleshooting]] and [map sources](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/SOURCES.md#star-map-data).

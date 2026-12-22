@@ -1,17 +1,40 @@
-## Starlemetry 0.6 for Windows
+## Starlemetry 0.7 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.6/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.6) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.7/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.7) · [[Installation and updates]]
 
 The images below show this build with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
 
-![Simulated flight from microTech to Wiley Flats with a separate waypoint at Lorville](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/star-map.jpg)
+## Version 0.7 · Live Action Deck and surface navigation
 
-## New in version 0.6
+Press **A** to see which controls Star Citizen makes available for your session. The deck starts locked. Open **Practice** to try examples offline or during replay.
+
+1. In Star Citizen, go to **Options → Comms, FOIP, VR & Head Tracking**. Choose **Local Only** for Local Services Access. Set **Game Telemetry** and **Game Telemetry Actions** to **Yes**.
+2. Return to your character. Choose **Connect locally** in the deck if prompted. Use **Check again** after changing a setting.
+3. Choose **Unlock live** and select an action. Check its details, then choose **Send to game**. Opening the deck or selecting a tile sends no command. Changing seats, opening a game menu or losing the feed locks controls again.
+
+[Action Deck guide](https://github.com/ianarsenault-tn/Starlemetry/wiki/Action-Deck-and-sharing) · [Official SDK game actions](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/#game-actions)
+
+### More locations on the star map
+
+![Area18 on ArcCorp with the All POIs switch, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/area18.jpg)
+
+- Press **M** and open a planet or moon. **All POIs** shows or hides surface pins without clearing your selection or personal waypoint.
+- **350 additional positions** bring the total to **489 mapped sites** across 25 bodies. Twelve security centers previously listed under Calliope now appear on microTech.
+- Select a pin or a directory entry to see site information. Where available, the map shows coordinates and an approximate surface distance to a nearby landmark. Rotate to see the far side or zoom in on crowded locations.
+- All 531 surface entries and 50 station facilities have details. The 42 surface entries without a reliable position remain searchable as **Area only**. Terrain is illustrative and positions may vary by game patch.
+
+[Map guide](https://github.com/ianarsenault-tn/Starlemetry/wiki/Star-map-and-navigation) · [Coordinate sources](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/SOURCES.md#star-map-data)
+
+**Windows ZIP SHA-256** `df8006de7cbe729de240928fd18129e0de770430fce896b5eeb59b3bc4bc1e59`
+
+## Version 0.6 · Star map and personal navigation
+
+![Simulated flight from microTech to Wiley Flats with a separate waypoint at Lorville](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/star-map.jpg)
 
 Press **M** to explore Stanton, Pyro and Nyx. Select **Follow** to see your reported area and your next quantum destination. Set a gold waypoint to plan a separate stop. Press **/** and search for **Wiley Flats** to see how the map centers on a surface site. See [[Star map and navigation]] for controls, POI coverage and examples.
 
 - Navigate 237 destination models, six orbital markers per supported planet or moon and 27 indexed Lagrange stations.
-- Browse 531 surface locations and 50 POIs at 41 stations. The map shows 139 approximate surface pins. Area-only entries open the parent model.
+- Browse 531 surface locations and 50 POIs at 41 stations. Version 0.6 introduced 139 approximate surface pins. Area-only entries open the parent model.
 - Choose a map waypoint without changing the game route. Follow switches between the reported area and the current named quantum target.
 - The map loads smaller overview textures and respects your motion preferences.
 
@@ -41,21 +64,21 @@ The timing test used 11 rounds with changing readings. The compared instrument v
 
 - **Fleet → Edit layout** opens the instruments for the selected ship or vehicle, even before you connect. Pin up to six readings. Your choices load when you take the controls.
 - **Flyby** and **Fleet** are the two atlas shortcuts. Choose **Connect** in the header to follow your character in Star Citizen. The scripted flight and station comparison screens have been retired.
-- **Action Deck Practice** is available offline and during replay. Press **A** to practice without sending game commands. See [[Action Deck and sharing]].
+- **Action Deck Practice** is available offline and during replay. Press **A** and select **Practice** to try controls without sending game commands. See [[Action Deck and sharing]].
 
-![Action Deck in Practice](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/action-deck.jpg)
+![Action Deck in Practice](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/action-deck.jpg)
 
-![Share Starlemetry in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/share.jpg)
+![Share Starlemetry in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/share.jpg)
 
 ## Flight help
 
 Hover or press **Tab** to learn what a setting or landing instrument means. The touchdown dial holds your last airborne vertical speed, which can differ from your speed at impact.
 
-![Touchdown on Wala with the dial explanation](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/touchdown.jpg)
+![Touchdown on Wala with the dial explanation](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/touchdown.jpg)
 
 If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** in **Options → Comms, FOIP, VR & Head Tracking**. **Game Telemetry Actions** can stay off. When the whole performance feed is missing, the live dashboard shows a setup reminder outside landing and combat. It clears when the data arrives. Hover over a blank performance reading or press **I → Performance** to see the instructions again.
 
-![Rendering quality explained in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/settings.jpg)
+![Rendering quality explained in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/settings.jpg)
 
 ## Flight and combat
 
@@ -64,19 +87,19 @@ If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** i
 - **Final approach** enlarges the descent dial at 100 m radar height, shows your margin to the descent alert and returns to the trend view above 115 m. Disable **Focus below 100 m** to keep the graph.
 - **Flight debrief** in Diagnostics summarizes observed flight, quantum, combat, work and driving times, fuel use, shield and health losses, peak load and landings. Replays summarize the whole file.
 
-![Combat damage on an RSI Perseus](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/combat.jpg)
+![Combat damage on an RSI Perseus](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/combat.jpg)
 
-![Landing instruments at Wiley Flats](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/approach.jpg)
+![Landing instruments at Wiley Flats](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/approach.jpg)
 
 ## Vehicles and work modes
 
 **Fleet** brings together ships, ground vehicles, suits and gravlev vehicles. Open **Fleet → Ships** to inspect the Origin M60. Choose **Ground** or **Gravlev** to explore 40 designs covering 53 entries. For mining or salvage, use **Edit layout** to prepare a MISC Prospector or Drake Vulture. The timer starts when Star Citizen reports the relevant mode.
 
-![New Centurion hologram in the Ground filter](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/ground.jpg)
+![New Centurion hologram in the Ground filter](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/ground.jpg)
 
 When the game reports mining or salvage mode, Starlemetry times that mode, including idle time. Work mode can appear for a crew seat with limited data. The SDK does not supply ore yield, rock charge, laser intensity or recovered material totals. Pin km/h, door or lock state, lights, seat mode or time in mode under **Vehicle**.
 
-![MISC Prospector in mining mode](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/mining.jpg)
+![MISC Prospector in mining mode](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/mining.jpg)
 
 ## Appearance and performance
 
