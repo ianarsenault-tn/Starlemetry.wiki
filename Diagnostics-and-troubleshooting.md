@@ -18,12 +18,12 @@ Press **D** in the dashboard. **Fresh frames** should increase. Stream rate meas
 | No tab or **Bridge offline** | Use the whole current address from the launcher window on the same PC. Restart the executable if the launcher has closed. |
 | **Waiting** | Start the game and check **Local Services Access → Local Only** and **Game Telemetry → Yes**. The launcher retries automatically. |
 | **Check key** | Copy the current Game Telemetry Passphrase. Regenerating it disconnects existing sessions. |
-| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.3) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.3/sdk/SDK_VERSION.md). |
-| No ship instruments | Finish any test or replay, take a pilot or driver seat and check the selected profile with **I**. A crew seat can have fewer readings. |
+| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.4) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.4/sdk/SDK_VERSION.md). |
+| No ship instruments | Exit any active replay, take a pilot or driver seat and check the selected profile with **I**. A crew seat can have fewer readings. |
 | Empty readings | The seat, game version or debug settings may omit a channel. A dash may also mean an estimate needs a longer sample. |
 | Blank 3D view | Extract the entire ZIP, keep Resources next to the executable and verify WebGL 2 and browser graphics acceleration. |
 | Unexpected landing view | Check gear state and radar height. Select **Auto view** to clear a manual override. |
-| Missing audio | Enable callouts in Flight settings, test tones and check the browser tab’s mute state. Replays stay silent. |
+| Missing audio | Enable callouts in Flight settings, select **Play sample** and check the browser tab’s mute state. Replays stay silent. |
 | A recording fails to save | Cancel exit, check disk space and folder access, then inspect Saved flights. Preserve any partial file. |
 
 For a report, include the Starlemetry release, game build, browser, seat, vehicle, observed behavior and a short reproduction. Redact passphrases and identifying information. [Open an issue](https://github.com/ianarsenault-tn/Starlemetry/issues/new) for reproducible bugs or use [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) for questions.
@@ -35,4 +35,4 @@ If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** i
 
 ## Action Deck stays in Practice
 
-Check that you are connected and in control of your character. End any test flight or replay. Enable **Game Telemetry Actions** in Star Citizen, close the menu and select **Unlock live**. After you change seats, switch tabs or lose the feed, unlock again. **Accepted** means the game received a request. Check the game before trying again. See [[Action Deck and sharing]].
+Check that you are connected and in control of your character. Exit any active replay. Enable **Game Telemetry Actions** in Star Citizen, close the menu and select **Unlock live**. After you change seats, switch tabs or lose the feed, unlock again. **Accepted** means the game received a request. Check the game before trying again. See [[Action Deck and sharing]].

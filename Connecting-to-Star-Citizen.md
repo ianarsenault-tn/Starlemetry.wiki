@@ -3,11 +3,11 @@
 1. Start Star Citizen. Open **Options → Comms, FOIP, VR & Head Tracking**.
 2. Set **Local Services Access** to **Local Only** and **Game Telemetry** to **Yes**. Leave **Game Telemetry Actions** off for instruments alone. Debug statistics are optional.
 3. Copy the **Game Telemetry Passphrase**. Keep it private. Never enter your RSI account password.
-4. Run **Starlemetry.exe** on the gaming PC. End any test flight. Choose **Connect**, paste the passphrase into **Game telemetry passphrase** and choose **Connect locally**.
+4. Run **Starlemetry.exe** on the gaming PC. Choose **Connect**, paste the passphrase into **Game telemetry passphrase** and choose **Connect locally**.
 5. Look for **Live**. Press **D** to open Diagnostics and confirm **Fresh frames** increases. A connection can be healthy while the game is in a menu or loading.
 6. Enter the game world. Check local conditions on foot, then take a pilot seat to see flight instruments. Use [[Diagnostics and troubleshooting]] if the display stays on standby.
 
-![The local connection dialog with the passphrase field empty](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.3/docs/screenshots/connect-locally.jpg)
+![The local connection dialog with the passphrase field empty](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.4/docs/screenshots/connect-locally.jpg)
 
 The [official telemetry guide](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/) describes the game settings. Starlemetry needs no inbound firewall rule, public port or game controls.
 
@@ -21,7 +21,7 @@ The [official telemetry guide](https://developers.robertsspaceindustries.com/sc/
 | Recover a closed tab | Copy the address from the still-running launcher window |
 | Stop the launcher from its window | Save your flight first, then press **Ctrl+C** in the launcher |
 
-![Exit with a recording in progress](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.3/docs/screenshots/save-and-exit.jpg)
+![Exit with a recording in progress](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.4/docs/screenshots/save-and-exit.jpg)
 
 Exiting disconnects all tabs using that launcher. The game stays open. If you see **Launcher closed**, close the remaining tab. Closing only a tab can leave the launcher and recorder running. If a save fails, choose **Cancel** and check Saved flights before deciding whether to exit.
 

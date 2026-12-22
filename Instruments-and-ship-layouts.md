@@ -1,4 +1,11 @@
-## Save a layout
+## Set up a ship or vehicle before connecting
+
+1. Open **Fleet** in the atlas. Search by name or choose the **Ships**, **Ground** or **Gravlev** filter.
+2. Select the model and choose **Edit layout**. Confirm the name under **Layout**. Ground vehicles open on the **Vehicle** readings.
+3. Pin readings in the order you want them. Choose **Save layout** to make a separate copy of the shared layout without changing any pins.
+4. Wait for the saved message and choose **Done**. Starlemetry loads your layout automatically when you pilot that class.
+
+## Change a layout while flying
 
 1. Take the pilot seat and press **I**, select a bottom reading or choose **Flight settings → Customize instruments**.
 2. Use **Shared layout** for your defaults. Choose **Save for this ship** to copy the defaults into a separate profile before editing.
@@ -6,11 +13,11 @@
 4. Remove a pin with **×**. Pin it again to put it last. Choose **Done** after the saved message appears.
 5. Fly the ship again to restore its layout. To prepare another class in advance, choose it under **Layout** and use **Save layout**.
 
-![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.3/docs/screenshots/ship-layout.jpg)
+![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.4/docs/screenshots/ship-layout.jpg)
 
 **Reset to auto** clears the selected pins. **Use shared layout → Remove layout?** removes just that ship’s override. Variants can have separate layouts even when the hologram is shared. The reported class and aliases select the profile. Personal ship names do not create separate profiles.
 
-## Reading groups in Beta 3 Preview 3
+## Reading groups in Beta 3 Preview 4
 
 | Group | Available information |
 | --- | --- |
