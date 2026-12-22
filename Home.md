@@ -1,10 +1,17 @@
 **Starlemetry** puts Star Citizen telemetry on a second screen. It runs on your Windows gaming PC, uses the official telemetry stream and starts with game controls locked.
 
-[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.9/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.9) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
+[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.10) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 
-![Combat and power on an RSI Perseus with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/combat-power.jpg)
+![Combat and power on an RSI Perseus with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/combat-power.jpg)
 
-## New in version 0.9
+## New in version 0.10
+
+- **Remember a display.** Pair your phone or tablet once and bookmark the MFD. **Pause sharing** keeps the pairing. **Unpair** removes it. See [[Vehicle MFD and device pairing]].
+- **Landing gear.** Tap to lower the gear, wait for it to finish moving and tap again to raise it. Check the game before repeating a command. See [[Action Deck and sharing]].
+- **Record and replay.** Choose **Record** in the header or press **Shift+R**. Use the same shortcut to stop and save. Press **L** to open [Saved flights](https://github.com/ianarsenault-tn/Starlemetry/wiki/Recording-and-replay).
+- **Live controls only.** Commands start locked and replay is read-only. Explore simulated controls and the Stanton map in the [interactive console](https://ianarsenault-tn.github.io/Starlemetry/#console).
+
+## Flight instruments
 
 Press **C** for [[Combat and power]]. Check shield faces, faults, weapon readiness and power switches. The compact strip on the flight screen opens the same panel.
 
@@ -14,13 +21,13 @@ Open [[Flight settings]] to set day or night brightness, tune your landing alert
 
 ## Action Deck and navigation
 
-Press **A** to open the locked Action Deck and see the controls your game reports. If you are offline, the deck explains how to connect. Choose **Practice** for examples that stay on this PC. See [[Action Deck and sharing]].
+Press **A** to open the locked Action Deck and see the controls your game reports. If you are offline, the deck explains how to connect. See [[Action Deck and sharing]].
 
 Press **M** and search for **Area18**. The **All POIs** switch shows or hides mapped locations on ArcCorp. Pick a site to see details and nearby landmarks. [[Star map and navigation]] covers other worlds, waypoints and flight tracking.
 
 ## Before boarding
 
-Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your instruments before connecting. The atlas now opens with **Flyby** and **Fleet**. For offline controls, press **A** and choose **Practice**. See [[Action Deck and sharing]] for live controls and [[Release notes]] for screenshots.
+Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your instruments before connecting. The atlas now opens with **Flyby** and **Fleet**. See [[Action Deck and sharing]] for live controls and [[Release notes]] for screenshots.
 
 ## First flight
 
@@ -47,7 +54,7 @@ Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your
 | Capture a session and review a landing | [[Recording and replay]] |
 | Investigate missing readings or a blank model | [[Diagnostics and troubleshooting]] |
 | Find local files and understand data handling | [[Privacy and storage]] |
-| Explore Starlemetry 0.9 | [[Release notes]] |
+| Explore Starlemetry 0.10 | [[Release notes]] |
 | Build from source or report an issue | [[Development and SDK]] |
 
-This wiki describes **Starlemetry 0.9 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+This wiki describes **Starlemetry 0.10 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.

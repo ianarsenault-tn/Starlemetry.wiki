@@ -1,8 +1,19 @@
-## Starlemetry 0.9 for Windows
+## Starlemetry 0.10 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.9/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.9) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.10) · [[Installation and updates]]
 
 The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.10 · Remembered displays, landing gear and flight recording
+
+![Landing gear selected in the locked Action Deck](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/action-deck.jpg)
+
+- **Remember a display.** Pair your phone or tablet once and bookmark the MFD. **Pause sharing** keeps the pairing. **Unpair** removes it. See [[Vehicle MFD and device pairing]].
+- **Landing gear.** Tap to lower the gear, wait for it to finish moving and tap again to raise it. Check the game before repeating a command. See [[Action Deck and sharing]].
+- **Record and replay.** Choose **Record** in the header or press **Shift+R**. Use the same shortcut to stop and save. Press **L** to open [Saved flights](https://github.com/ianarsenault-tn/Starlemetry/wiki/Recording-and-replay).
+- **Live controls only.** Commands start locked and replay is read-only. Explore simulated controls and the Stanton map in the [interactive console](https://ianarsenault-tn.github.io/Starlemetry/#console).
+
+**Updating from 0.9.** Exit the old launcher and extract the new ZIP into a fresh folder. Pair your device once with **Remember this device** selected. The PC creates a local HTTPS certificate. Stop if your browser cannot verify it.
 
 ## Version 0.9 · Combat and power
 

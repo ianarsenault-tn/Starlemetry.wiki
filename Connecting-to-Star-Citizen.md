@@ -7,7 +7,7 @@
 5. Look for **Live**. Press **D** to open Diagnostics and confirm **Fresh frames** increases. A connection can be healthy while the game is in a menu or loading.
 6. Enter the game world. Check local conditions on foot, then take a pilot seat to see flight instruments. Use [[Diagnostics and troubleshooting]] if the display stays on standby.
 
-![The local connection dialog with the passphrase field empty](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/connect-locally.jpg)
+![The local connection dialog with the passphrase field empty](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/connect-locally.jpg)
 
 The [official telemetry guide](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/) describes the game settings. Starlemetry needs no inbound firewall rule, public port or game controls.
 
@@ -21,7 +21,7 @@ The [official telemetry guide](https://developers.robertsspaceindustries.com/sc/
 | Recover a closed tab | Copy the address from the still-running launcher window |
 | Stop the launcher from its window | Save your flight first, then press **Ctrl+C** in the launcher |
 
-![Exit with a recording in progress](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/save-and-exit.jpg)
+![Exit with a recording in progress](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/save-and-exit.jpg)
 
 Exiting disconnects all tabs using that launcher. The game stays open. If you see **Launcher closed**, close the remaining tab. Closing only a tab can leave the launcher and recorder running. If a save fails, choose **Cancel** and check Saved flights before deciding whether to exit.
 
@@ -29,7 +29,7 @@ Next time, run the launcher again, use the new tab and enter the current telemet
 
 ## Optional controls
 
-To use live actions, enable **Game Telemetry Actions** in the same settings, return to your character and open Starlemetry. Press **A**, connect from the deck if needed and choose **Unlock live** once the action list appears. The game decides which actions your seat can use. See [[Action Deck and sharing]] for practice, confirmations and automatic locking.
+To use live actions, enable **Game Telemetry Actions** in the same settings, return to your character and open Starlemetry. Press **A**, connect from the deck if needed and choose **Unlock live** once the action list appears. The game decides which actions your seat can use. See [[Action Deck and sharing]] for confirmations and automatic locking.
 
 ## Performance data
 

@@ -1,8 +1,10 @@
 ## What stays on the gaming PC
 
-The Windows launcher serves the dashboard over **127.0.0.1** on a new port each launch. It uses the official telemetry stream on the same PC. The Action Deck starts locked. Practice stays local. To send a command, enable **Game Telemetry Actions**, unlock the deck and choose a supported action. Closing the deck locks it again. The passphrase stays in memory for the connection and is excluded from recordings and layouts.
+The Windows launcher serves the dashboard over **127.0.0.1** on a new port each launch. It uses the official telemetry stream on the same PC. The Action Deck starts locked. To send a command, enable **Game Telemetry Actions**, unlock the deck and choose a supported action. Closing the deck locks it again. The passphrase stays in memory for the connection and is excluded from recordings and layouts.
 
-**Optional device pairing.** Only the PC dashboard can start sharing. The separate HTTPS display receives selected vehicle data, button layouts and, if allowed, access to the game action interface. The paired device can edit layouts. The PC keeps the passphrase, portrait, public profile, recording library and mission details. End access with **Sharing on → Stop sharing** or exit the launcher. Do not share a screenshot of a live pairing code.
+**Optional device pairing.** Only the PC dashboard can start sharing. The separate HTTPS display receives selected vehicle data, button layouts and, if allowed, access to the game action interface. The paired device can edit layouts. The PC keeps the passphrase, portrait, public profile, recording library and mission details. Choose **Pause sharing** to suspend access or **Unpair** to revoke it. Exiting stops the server. A remembered display can reconnect after restart unless sharing is paused. Do not share a screenshot of a live pairing code.
+
+**Remembered display.** The PC stores a verifier, its local HTTPS certificate and the selected network and permissions under your Windows account. The browser stores a secure, HTTP-only cookie. The display starts locked on reconnection. If you clear site data or switch browsers, follow [[Vehicle MFD and device pairing]] to pair again.
 
 **Public profile lookup.** Choosing **Load profile** sends the entered citizen handle to the RSI website. The lookup does not use login credentials. Choose **Remove profile** to clear the saved snapshot.
 
@@ -14,6 +16,7 @@ Press **Win+R**, paste `%LOCALAPPDATA%\Starlemetry` and press **Enter**.
 | `Flights\` | Opt-in, plain-text flight recordings in NDJSON format |
 | `action-pins.json` | Up to nine favorite action IDs |
 | `mfd.json` | Shared and per-vehicle MFD button layouts |
+| `touch-device.bin` and `touch-keys` | Remembered device settings and keys protected by Windows DPAPI. Keep these files private. |
 | `pilot.json` | Optional public RSI profile snapshot |
 | `display.json` | Rendering quality, approach focus, day and night brightness, active display mode and optional cropped portrait |
 | `%LOCALAPPDATA%\Downlink\Flights` | Legacy recordings shown as a read-only Downlink archive when present |
