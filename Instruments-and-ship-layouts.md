@@ -7,17 +7,17 @@
 
 ## Change a layout while flying
 
-1. Take the pilot seat and press **I**, select a bottom reading or choose **Flight settings → Customize instruments**.
+1. Take the pilot seat and press **I**, select a bottom reading or choose **Flight settings → Flight → Customize instruments**.
 2. Use **Shared layout** for your defaults. Choose **Save for this ship** to copy the defaults into a separate profile before editing.
 3. Select readings in the order you want them. Pinned readings start on the left. Unpinned slots adapt to the activity. All six slots can be pinned.
 4. Remove a pin with **×**. Pin it again to put it last. Choose **Done** after the saved message appears.
 5. Fly the ship again to restore its layout. To prepare another class in advance, choose it under **Layout** and use **Save layout**.
 
-![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/ship-layout.jpg)
+![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/ship-layout.jpg)
 
 **Reset to auto** clears the selected pins. **Use shared layout → Remove layout?** removes just that ship’s override. Variants can have separate layouts even when the hologram is shared. The reported class and aliases select the profile. Personal ship names do not create separate profiles.
 
-## Reading groups in Starlemetry 0.8
+## Reading groups in Starlemetry 0.9
 
 | Group | Available information |
 | --- | --- |

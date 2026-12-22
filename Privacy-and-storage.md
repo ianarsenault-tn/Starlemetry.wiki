@@ -15,7 +15,7 @@ Press **Win+R**, paste `%LOCALAPPDATA%\Starlemetry` and press **Enter**.
 | `action-pins.json` | Up to nine favorite action IDs |
 | `mfd.json` | Shared and per-vehicle MFD button layouts |
 | `pilot.json` | Optional public RSI profile snapshot |
-| `display.json` | Display preferences and optional cropped portrait |
+| `display.json` | Rendering quality, approach focus, day and night brightness, active display mode and optional cropped portrait |
 | `%LOCALAPPDATA%\Downlink\Flights` | Legacy recordings shown as a read-only Downlink archive when present |
 
 A flight can reveal a ship name, route, timestamps, mission title and objectives, fuel, weapons, character vitals, warnings and optional performance readings. Keep recordings private. Review any file or screenshot before sharing it. The recorder excludes the telemetry passphrase, session token, account details, chat, raw RPC data and portraits.

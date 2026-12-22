@@ -1,8 +1,20 @@
-## Starlemetry 0.8 for Windows
+## Starlemetry 0.9 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.8/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.8) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.9/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.9) · [[Installation and updates]]
 
-The images below show this build with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.9 · Combat and power
+
+![Simulated RSI Perseus shield faces, power switches and weapon readiness](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/combat-power.jpg)
+
+- Press **C** to check power switches, system faults, shield faces and weapon groups. Select the compact strip in flight for the same view. See [[Combat and power]].
+- Enter cockpit mode for larger touch controls on the MFD. The paired display has its own brightness control. See [[Vehicle MFD and device pairing]].
+- Use the five sections in [[Flight settings]]. Choose **Display** for separate day and night brightness.
+- Find matching POI icons on the globe and in the directory. Zoom in for more labels. See [[Star map and navigation]].
+- Watch the shield ring and heading move between readings. Connection alerts and successful save confirmations clear automatically.
+
+**Version 0.9 ZIP SHA-256** `4b7a589068224dcdd728de1fb53dc6eb9a7c1fae46fd352285ce3299f5a68bcc`
 
 ## Version 0.8 · Vehicle MFD and device pairing
 
@@ -15,7 +27,7 @@ The images below show this build with simulated readings. On a desktop, move the
 
 Follow [[Vehicle MFD and device pairing]] for setup and troubleshooting.
 
-**Windows ZIP SHA-256** `5a2da18dafb6034a2c119a0690bf1a92688c775a06c3e8d03eb3b605a267b53c`
+**Version 0.8 ZIP SHA-256** `5a2da18dafb6034a2c119a0690bf1a92688c775a06c3e8d03eb3b605a267b53c`
 
 ## Version 0.7 · Live Action Deck and surface navigation
 

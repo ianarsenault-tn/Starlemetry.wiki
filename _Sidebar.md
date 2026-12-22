@@ -4,6 +4,8 @@
 - [[Connecting to Star Citizen]]
 - [[Star map and navigation]]
 - [[Flight deck]]
+- [[Combat and power]]
+- [[Flight settings]]
 - [[Vehicle MFD and device pairing]]
 - [[Action Deck and sharing]]
 - [[Instruments and ship layouts]]
@@ -16,6 +18,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.8)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.9)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)

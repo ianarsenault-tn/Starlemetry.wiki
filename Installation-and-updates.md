@@ -1,6 +1,6 @@
-## Download Starlemetry 0.8 for Windows
+## Download Starlemetry 0.9 for Windows
 
-**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.8/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.8/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.8) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
+**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.9/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.9/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.9) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
 
 Starlemetry is a portable Windows application. The ZIP contains the launcher, runtime, model library and offline guide. The source archives on GitHub omit the application binaries and models.
 
@@ -20,7 +20,7 @@ Starlemetry is a portable Windows application. The ZIP contains the launcher, ru
 4. Move the dashboard to your chosen screen and press **F** for full screen. Select **Fleet** to browse ships and vehicles. Choose **Edit layout** to pin readings for the selected model, or go straight to **Connect**.
 5. Follow [[Connecting to Star Citizen]] for live data. **Flight settings → Open the user guide** works offline too.
 
-![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/first-launch.jpg)
+![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.9/docs/screenshots/first-launch.jpg)
 
 For a second display on a phone or tablet, choose **Flight settings → Pair device**. Follow [[Vehicle MFD and device pairing]] first. You only install Starlemetry on the PC.
 
@@ -32,10 +32,10 @@ The Windows launcher is unsigned. Follow your Windows security policy. To check 
 (Get-FileHash .\Starlemetry-Windows-x64.zip -Algorithm SHA256).Hash
 ```
 
-Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.8 only**, the SHA-256 is `5a2da18dafb6034a2c119a0690bf1a92688c775a06c3e8d03eb3b605a267b53c`.
+Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.9 only**, the SHA-256 is `4b7a589068224dcdd728de1fb53dc6eb9a7c1fae46fd352285ce3299f5a68bcc`.
 
 ### Update or uninstall
 
 Stop any recording and exit the old launcher. If an earlier build has no Exit button, use **Ctrl+C** in its window after saving. Extract the new ZIP into a **fresh folder**. Launch it and check the number at the top of **Flight settings**. Confirm that your layouts load before retiring the old copy. Mixing Resources from different releases can break models.
 
-To uninstall, exit the launcher and remove the application directory. Layouts and recordings remain in the separate [local data folder](Privacy-and-storage).
+To uninstall, exit the launcher and remove the application directory. Layouts and recordings remain in the separate [local data folder](https://github.com/ianarsenault-tn/Starlemetry/wiki/Privacy-and-storage).
