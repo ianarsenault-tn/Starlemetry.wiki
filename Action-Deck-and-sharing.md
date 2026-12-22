@@ -1,6 +1,6 @@
 ## Use the action deck
 
-![Practice with Sensor ping selected and a hold of 2.5 seconds](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/action-deck.jpg)
+![Practice with Sensor ping selected and a hold of 2.5 seconds](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/action-deck.jpg)
 
 1. Press **A** in the Starlemetry tab or select the four-square icon next to Flight settings. The deck opens in **Practice**. Try **Sensor ping**, adjust the duration slider and press **Try action**. Practice uses examples and sends nothing to Star Citizen.
 2. Search by name or action ID, or filter by category. Select the star to save up to nine **Favorites** on this PC. Favorites missing from the current list appear under **Unavailable favorites**, where you can remove them.
@@ -12,7 +12,7 @@
 
 ## Share Starlemetry
 
-![The sharing panel in Flight settings with the public download link](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/share.jpg)
+![The sharing panel in Flight settings with the public download link](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/share.jpg)
 
 Open **Flight settings → Share Starlemetry** beside the user guide. Choose **Preview** to see the download and setup page, **Copy link** to paste it into a chat, or **Share via…** to choose a sharing app if your browser supports it. If clipboard access is blocked, press **Ctrl+C** on the selected link. Sharing uses the public website. Your local dashboard address, passphrase, portrait, layouts and recordings stay private.
 

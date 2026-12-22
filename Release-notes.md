@@ -1,12 +1,21 @@
-## Starlemetry 0.5 for Windows
+## Starlemetry 0.6 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.5/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.5) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.6/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.6) · [[Installation and updates]]
 
 The images below show this build with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
 
-![Quantum travel to Port Tressler with ETA, range and contract time](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/quantum.jpg)
+![Simulated flight from microTech to Wiley Flats with a separate waypoint at Lorville](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/star-map.jpg)
 
-## New in version 0.5
+## New in version 0.6
+
+Press **M** to explore Stanton, Pyro and Nyx. Select **Follow** to see your reported area and your next quantum destination. Set a gold waypoint to plan a separate stop. Press **/** and search for **Wiley Flats** to see how the map centers on a surface site. See [[Star map and navigation]] for controls, POI coverage and examples.
+
+- Navigate 237 destination models, six orbital markers per supported planet or moon and 27 indexed Lagrange stations.
+- Browse 531 surface locations and 50 POIs at 41 stations. The map shows 139 approximate surface pins. Area-only entries open the parent model.
+- Choose a map waypoint without changing the game route. Follow switches between the reported area and the current named quantum target.
+- The map loads smaller overview textures and respects your motion preferences.
+
+## Version 0.5 · Rendering and instrument performance
 
 Starlemetry now uses numbered releases. To check your installed version, look at the top of **Flight settings**, the browser tab or the launcher window.
 
@@ -34,19 +43,19 @@ The timing test used 11 rounds with changing readings. The compared instrument v
 - **Flyby** and **Fleet** are the two atlas shortcuts. Choose **Connect** in the header to follow your character in Star Citizen. The scripted flight and station comparison screens have been retired.
 - **Action Deck Practice** is available offline and during replay. Press **A** to practice without sending game commands. See [[Action Deck and sharing]].
 
-![Action Deck in Practice](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/action-deck.jpg)
+![Action Deck in Practice](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/action-deck.jpg)
 
-![Share Starlemetry in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/share.jpg)
+![Share Starlemetry in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/share.jpg)
 
 ## Flight help
 
 Hover or press **Tab** to learn what a setting or landing instrument means. The touchdown dial holds your last airborne vertical speed, which can differ from your speed at impact.
 
-![Touchdown on Wala with the dial explanation](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/touchdown.jpg)
+![Touchdown on Wala with the dial explanation](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/touchdown.jpg)
 
 If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** in **Options → Comms, FOIP, VR & Head Tracking**. **Game Telemetry Actions** can stay off. When the whole performance feed is missing, the live dashboard shows a setup reminder outside landing and combat. It clears when the data arrives. Hover over a blank performance reading or press **I → Performance** to see the instructions again.
 
-![Rendering quality explained in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/settings.jpg)
+![Rendering quality explained in Flight settings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/settings.jpg)
 
 ## Flight and combat
 
@@ -55,19 +64,19 @@ If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** i
 - **Final approach** enlarges the descent dial at 100 m radar height, shows your margin to the descent alert and returns to the trend view above 115 m. Disable **Focus below 100 m** to keep the graph.
 - **Flight debrief** in Diagnostics summarizes observed flight, quantum, combat, work and driving times, fuel use, shield and health losses, peak load and landings. Replays summarize the whole file.
 
-![Combat damage on an RSI Perseus](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/combat.jpg)
+![Combat damage on an RSI Perseus](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/combat.jpg)
 
-![Landing instruments at Wiley Flats](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/approach.jpg)
+![Landing instruments at Wiley Flats](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/approach.jpg)
 
 ## Vehicles and work modes
 
 **Fleet** brings together ships, ground vehicles, suits and gravlev vehicles. Open **Fleet → Ships** to inspect the Origin M60. Choose **Ground** or **Gravlev** to explore 40 designs covering 53 entries. For mining or salvage, use **Edit layout** to prepare a MISC Prospector or Drake Vulture. The timer starts when Star Citizen reports the relevant mode.
 
-![New Centurion hologram in the Ground filter](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/ground.jpg)
+![New Centurion hologram in the Ground filter](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/ground.jpg)
 
 When the game reports mining or salvage mode, Starlemetry times that mode, including idle time. Work mode can appear for a crew seat with limited data. The SDK does not supply ore yield, rock charge, laser intensity or recovered material totals. Pin km/h, door or lock state, lights, seat mode or time in mode under **Vehicle**.
 
-![MISC Prospector in mining mode](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.5/docs/screenshots/mining.jpg)
+![MISC Prospector in mining mode](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.6/docs/screenshots/mining.jpg)
 
 ## Appearance and performance
 

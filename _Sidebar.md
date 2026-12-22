@@ -2,6 +2,7 @@
 
 - [[Installation and updates]]
 - [[Connecting to Star Citizen]]
+- [[Star map and navigation]]
 - [[Flight deck]]
 - [[Action Deck and sharing]]
 - [[Instruments and ship layouts]]
@@ -14,6 +15,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.5)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.6)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)
