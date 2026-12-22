@@ -13,11 +13,11 @@
 4. Remove a pin with **×**. Pin it again to put it last. Choose **Done** after the saved message appears.
 5. Fly the ship again to restore its layout. To prepare another class in advance, choose it under **Layout** and use **Save layout**.
 
-![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/ship-layout.jpg)
+![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/ship-layout.jpg)
 
 **Reset to auto** clears the selected pins. **Use shared layout → Remove layout?** removes just that ship’s override. Variants can have separate layouts even when the hologram is shared. The reported class and aliases select the profile. Personal ship names do not create separate profiles.
 
-## Reading groups in Starlemetry 0.7
+## Reading groups in Starlemetry 0.8
 
 | Group | Available information |
 | --- | --- |
@@ -31,3 +31,8 @@
 Try **Speed**, **Weakest face**, **Guns ready** and **Decoys** for a fighter. For hauling, try **Hydrogen**, **Est. H₂ time**, **Quantum fuel** and **Deadline in**. Leave two slots automatic in each layout.
 
 A dash means a value is unavailable or an estimate needs more samples. Endurance assumes the current consumption rate. Weapon pins follow slot order, which can change with the loadout. Low countermeasure warnings remain available even with six pins.
+
+
+## Touchscreen controls
+
+Press **V** for the Vehicle MFD. See [[Vehicle MFD and device pairing]] to pair a phone or tablet, change button positions and troubleshoot connections. Sharing is optional. Keep Star Citizen on **Local Only**.

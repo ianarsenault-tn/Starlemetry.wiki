@@ -1,10 +1,16 @@
 **Starlemetry** puts Star Citizen telemetry on a second screen. It runs on your Windows gaming PC, uses the official telemetry stream and starts with game controls locked.
 
-[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.7/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.7) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
+[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.8/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.8) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 
-![ArcCorp showing Area18 and the All POIs switch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/area18.jpg)
+![Vehicle MFD showing simulated Carrack readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/touch-mfd.jpg)
 
-## New in version 0.7
+## New in version 0.8
+
+Press **V** for a vehicle display with live instruments and 12 configurable buttons. Change the layout for one vehicle or save a default for all vehicles.
+
+Open **Flight settings → Pair device** to put the MFD on a phone or tablet. Use **RSI profile** to load a public citizen dossier on the PC. See [[Vehicle MFD and device pairing]] for screenshots, connection steps and controls.
+
+## Action Deck and navigation
 
 Press **A** to open the locked Action Deck and see the controls your game reports. If you are offline, the deck explains how to connect. Choose **Practice** for examples that stay on this PC. See [[Action Deck and sharing]].
 
@@ -26,6 +32,7 @@ Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your
 
 | I want to… | Go to |
 | --- | --- |
+| Customize controls, pair a phone or import a profile | [[Vehicle MFD and device pairing]] |
 | Find a station, search for a POI or follow a jump | [[Star map and navigation]] |
 | Install, verify a download or update | [[Installation and updates]] |
 | Set up game telemetry, reconnect or close the app | [[Connecting to Star Citizen]] |
@@ -36,7 +43,7 @@ Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your
 | Capture a session and review a landing | [[Recording and replay]] |
 | Investigate missing readings or a blank model | [[Diagnostics and troubleshooting]] |
 | Find local files and understand data handling | [[Privacy and storage]] |
-| Explore Starlemetry 0.7 | [[Release notes]] |
+| Explore Starlemetry 0.8 | [[Release notes]] |
 | Build from source or report an issue | [[Development and SDK]] |
 
-This wiki describes **Starlemetry 0.7 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+This wiki describes **Starlemetry 0.8 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.

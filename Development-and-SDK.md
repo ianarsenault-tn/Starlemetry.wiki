@@ -2,17 +2,19 @@
 
 The Windows launcher hosts the local dashboard and uses CIG’s generated gRPC client. The bridge filters incoming frames, the dashboard selects instruments and artwork, and the optional recorder writes a local series of samples. Live sessions and replays share the same display logic.
 
-| Component | Source for Starlemetry 0.7 |
+| Component | Source for Starlemetry 0.8 |
 | --- | --- |
-| Local Windows bridge | [Program.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/bridge/Program.cs) |
-| Optional controls | [ActionDeck.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/bridge/ActionDeck.cs) and [actions.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/actions.js) |
-| Sharing | [share.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/share.js) |
-| Ground models | [Vehicle profiles](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/vehicle_profiles.py) and [reference register](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/vehicle-references.json) |
-| Flight recorder | [FlightRecorder.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/bridge/FlightRecorder.cs) |
-| Mode selection and destinations | [flight.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/flight.js) |
-| Adaptive instrument strip | [instruments.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/instruments.js) |
-| Replays and events | [recordings.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/studio/recordings.js) |
-| Model sources and scope | [SOURCES.md](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/SOURCES.md) |
+| Local Windows bridge | [Program.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/bridge/Program.cs) |
+| Optional controls | [ActionDeck.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/bridge/ActionDeck.cs) and [actions.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/actions.js) |
+| Sharing | [share.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/share.js) |
+| Vehicle MFD | [Touch controls](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/mfd.js) · [Pairing server](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/bridge/TouchServer.cs) · [MFD checks](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/checks/mfd.py) |
+| Public RSI profile | [Profile loader](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/bridge/Pilot.cs) |
+| Ground models | [Vehicle profiles](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/vehicle_profiles.py) and [reference register](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/vehicle-references.json) |
+| Flight recorder | [FlightRecorder.cs](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/bridge/FlightRecorder.cs) |
+| Mode selection and destinations | [flight.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/flight.js) |
+| Adaptive instrument strip | [instruments.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/instruments.js) |
+| Replays and events | [recordings.js](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/studio/recordings.js) |
+| Model sources and scope | [SOURCES.md](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/SOURCES.md) |
 
 ## Official SDK references
 
@@ -22,18 +24,18 @@ The Windows launcher hosts the local dashboard and uses CIG’s generated gRPC c
 
 ## Reproduce the public build
 
-Start with the [Starlemetry 0.7 build guide](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/docs/BUILD.md). The matching release ZIP supplies 452 GLB models. The automated checks load synthetic samples from the source checkout. Work in a clean checkout at the same tag, restore those resources and use Python 3.11+, Node.js with npm, Chrome and .NET 10. The guide lists simulator, browser and packaging checks.
+Start with the [Starlemetry 0.8 build guide](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/docs/BUILD.md). The matching release ZIP supplies 452 GLB models. The automated checks load synthetic samples from the source checkout. Work in a clean checkout at the same tag, restore those resources and use Python 3.11+, Node.js with npm, Chrome and .NET 10. The guide lists simulator, browser and packaging checks.
 
-The **Version** field in the launcher project supplies the number in the launcher, dashboard tab and Flight settings. The matching release tag is `v0.7`.
+The **Version** field in the launcher project supplies the number in the launcher, dashboard tab and Flight settings. The matching release tag is `v0.8`.
 
-Run [the renderer check](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/checks/render_cost.py) with `python -B checks/render_cost.py` after building the offline browser cache. It checks orbital reuse, cancelled loads, texture disposal, altitude scale changes and the vertical speed history on manual approach.
+Run [the renderer check](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/checks/render_cost.py) with `python -B checks/render_cost.py` after building the offline browser cache. It checks orbital reuse, cancelled loads, texture disposal, altitude scale changes and the vertical speed history on manual approach.
 
 For a contribution, explain the player task, list affected modes, document SDK fields and describe behavior when a reading is missing. Use synthetic samples. Keep real session files and secrets out of pull requests. Include before and after screenshots for visible changes.
 
-[Technical reference](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/REFERENCE.md) · [Notices](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/docs/NOTICE.md) · [SDK terms](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/sdk/LICENSE) · [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) · [Issues](https://github.com/ianarsenault-tn/Starlemetry/issues)
+[Technical reference](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/REFERENCE.md) · [Notices](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/docs/NOTICE.md) · [SDK terms](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/sdk/LICENSE) · [Discussions](https://github.com/ianarsenault-tn/Starlemetry/discussions) · [Issues](https://github.com/ianarsenault-tn/Starlemetry/issues)
 
 ## Star map data
 
-[Coordinate sources and coverage](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/SOURCES.md#star-map-data) describe surface pins, station facilities and reference orbits. Run `python -B checks/navigation.py` after building the dashboard. [See the navigation checks](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/checks/navigation.py).
+[Coordinate sources and coverage](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/SOURCES.md#star-map-data) describe surface pins, station facilities and reference orbits. Run `python -B checks/navigation.py` after building the dashboard. [See the navigation checks](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/checks/navigation.py).
 
-The [supplemental position converter](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.7/tools/map_positions.py) runs offline. The Action Deck reads the catalog without a control ticket. An explicit unlock refreshes available actions. Run `python -B checks/actions.py` with the SDK simulator to check both paths.
+The [supplemental position converter](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.8/tools/map_positions.py) runs offline. The Action Deck reads the catalog without a control ticket. An explicit unlock refreshes available actions. Run `python -B checks/actions.py` with the SDK simulator to check both paths.

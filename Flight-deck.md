@@ -20,15 +20,15 @@ Starlemetry chooses a view from the signals the game reports. Live data and save
 
 On desktop, move the pointer to the top edge for Diagnostics and display controls. The connection status, settings and Exit stay in view. **Live** indicates a game connection. **Replay** indicates a saved flight. Screenshots marked **Simulator** use sample readings. Move the pointer over the row above the six readings for manual views. Keyboard focus reveals controls too.
 
-![Origin M60 preflight checks on the pad](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/preflight.jpg)
+![Origin M60 preflight checks on the pad](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/preflight.jpg)
 
 Use **Ship systems** or **Landing instruments** to select a panel and **Auto view** to release it. Landing and quantum transitions take priority over the systems view. Select **Inspect** to rotate a known ship model. A single shield bubble cannot show which side was hit.
 
-![A projectile hit on an RSI Perseus with separate shield and health changes](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/combat.jpg)
+![A projectile hit on an RSI Perseus with separate shield and health changes](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/combat.jpg)
 
 ### Landing setup
 
-![Origin M60 approaching Wiley Flats with gear down at 86 m](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/approach.jpg)
+![Origin M60 approaching Wiley Flats with gear down at 86 m](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/approach.jpg)
 
 Set **Descent alert** between 1 and 10 m/s in **Flight settings**. The default is 4 m/s. The alert uses radar height and descent rate. It cannot predict damage or identify an assigned hangar. **Est. to surface** needs consistent radar and vertical speed samples. No radar return is common in space.
 
@@ -38,13 +38,14 @@ Optional voice or tone callouts sound at 500, 200, 100, 50, 20, 10 and 5 m durin
 
 Hover over a reading or focus it with **Tab** to see how to interpret it. Try the approach dial, the touchdown summary, recent landings or a control in **Flight settings**.
 
-![Last airborne sample in the touchdown summary](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.7/docs/screenshots/touchdown.jpg)
+![Last airborne sample in the touchdown summary](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.8/docs/screenshots/touchdown.jpg)
 
 ### Controls
 
 | Key or gesture | Action |
 | --- | --- |
 | **F** | Toggle full screen |
+| **V** | Open the vehicle MFD |
 | **A** | Open the Action Deck or choose Practice in the deck |
 | **I** | Configure the six instrument slots |
 | **D** | Open Diagnostics outside practice mode |
