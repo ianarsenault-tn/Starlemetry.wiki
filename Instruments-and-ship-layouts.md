@@ -6,11 +6,11 @@
 4. Remove a pin with **×**. Pin it again to put it last. Choose **Done** after the saved message appears.
 5. Fly the ship again to restore its layout. To prepare another class in advance, choose it under **Layout** and use **Save layout**.
 
-![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.1/docs/screenshots/ship-layout.jpg)
+![Cutlass Black layout with four fixed and two adaptive slots](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.2/docs/screenshots/ship-layout.jpg)
 
 **Reset to auto** clears the selected pins. **Use shared layout → Remove layout?** removes just that ship’s override. Variants can have separate layouts even when the hologram is shared. The reported class and aliases select the profile. Personal ship names do not create separate profiles.
 
-## Reading groups in Beta 3 Preview 1
+## Reading groups in Beta 3 Preview 2
 
 | Group | Available information |
 | --- | --- |
