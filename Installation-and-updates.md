@@ -1,6 +1,6 @@
-## Download Windows Beta 3 Preview 4
+## Download Windows Beta 3 Preview 5
 
-**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.4/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.4/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.4) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
+**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.5/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.1.0-beta.3.preview.5/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.5) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
 
 Starlemetry is a portable Windows application. The ZIP contains the launcher, runtime, model library and offline guide. The source archives on GitHub omit the application binaries and models.
 
@@ -20,7 +20,7 @@ Starlemetry is a portable Windows application. The ZIP contains the launcher, ru
 4. Move the dashboard to your chosen screen and press **F** for full screen. Select **Fleet** to browse ships and vehicles. Choose **Edit layout** to pin readings for the selected model, or go straight to **Connect**.
 5. Follow [[Connecting to Star Citizen]] for live data. **Flight settings → Open the user guide** works offline too.
 
-![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.4/docs/screenshots/first-launch.jpg)
+![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.1.0-beta.3.preview.5/docs/screenshots/first-launch.jpg)
 
 ### Verify your download
 
@@ -30,7 +30,7 @@ The beta is unsigned. Follow your Windows security policy. To check the download
 (Get-FileHash .\Starlemetry-Windows-x64.zip -Algorithm SHA256).Hash
 ```
 
-Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Beta 3 Preview 4 only**, the SHA-256 is `d4f491228996b617d042896a7cad1b4d2619ef5bcaa9b3fff57dfcdfab0bd33c`.
+Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Beta 3 Preview 5 only**, the SHA-256 is `d7e29fbe1fcffb6496605bbde0dcabd76e15b47a5fbda945766dc53fd221372f`.
 
 ### Update or uninstall
 

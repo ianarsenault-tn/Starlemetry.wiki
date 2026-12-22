@@ -18,7 +18,7 @@ Press **D** in the dashboard. **Fresh frames** should increase. Stream rate meas
 | No tab or **Bridge offline** | Use the whole current address from the launcher window on the same PC. Restart the executable if the launcher has closed. |
 | **Waiting** | Start the game and check **Local Services Access → Local Only** and **Game Telemetry → Yes**. The launcher retries automatically. |
 | **Check key** | Copy the current Game Telemetry Passphrase. Regenerating it disconnects existing sessions. |
-| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.4) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.4/sdk/SDK_VERSION.md). |
+| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.5) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.5/sdk/SDK_VERSION.md). |
 | No ship instruments | Exit any active replay, take a pilot or driver seat and check the selected profile with **I**. A crew seat can have fewer readings. |
 | Empty readings | The seat, game version or debug settings may omit a channel. A dash may also mean an estimate needs a longer sample. |
 | Blank 3D view | Extract the entire ZIP, keep Resources next to the executable and verify WebGL 2 and browser graphics acceleration. |
