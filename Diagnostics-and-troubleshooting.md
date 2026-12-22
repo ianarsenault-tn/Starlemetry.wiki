@@ -18,7 +18,7 @@ Press **D** in the dashboard. **Fresh frames** should increase. Stream rate meas
 | No tab or **Bridge offline** | Use the whole current address from the launcher window on the same PC. Restart the executable if the launcher has closed. |
 | **Waiting** | Start the game and check **Local Services Access → Local Only** and **Game Telemetry → Yes**. The launcher retries automatically. |
 | **Check key** | Copy the current Game Telemetry Passphrase. Regenerating it disconnects existing sessions. |
-| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.2) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.2/sdk/SDK_VERSION.md). |
+| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.3) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.1.0-beta.3.preview.3/sdk/SDK_VERSION.md). |
 | No ship instruments | Finish any test or replay, take a pilot or driver seat and check the selected profile with **I**. A crew seat can have fewer readings. |
 | Empty readings | The seat, game version or debug settings may omit a channel. A dash may also mean an estimate needs a longer sample. |
 | Blank 3D view | Extract the entire ZIP, keep Resources next to the executable and verify WebGL 2 and browser graphics acceleration. |
@@ -31,3 +31,8 @@ For a report, include the Starlemetry release, game build, browser, seat, vehicl
 ## Missing Server FPS or Ping
 
 If **Server FPS** and **Ping** are blank, enable **Game Telemetry Debug Info** in **Options → Comms, FOIP, VR & Head Tracking**. **Game Telemetry Actions** can stay off. When the whole performance feed is missing, the live dashboard shows a setup reminder outside landing and combat. It clears when the data arrives. Hover over a blank performance reading or press **I → Performance** to see the instructions again.
+
+
+## Action Deck stays in Practice
+
+Check that you are connected and in control of your character. End any test flight or replay. Enable **Game Telemetry Actions** in Star Citizen, close the menu and select **Unlock live**. After you change seats, switch tabs or lose the feed, unlock again. **Accepted** means the game received a request. Check the game before trying again. See [[Action Deck and sharing]].

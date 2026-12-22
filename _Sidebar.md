@@ -3,6 +3,7 @@
 - [[Installation and updates]]
 - [[Connecting to Star Citizen]]
 - [[Flight deck]]
+- [[Action Deck and sharing]]
 - [[Instruments and ship layouts]]
 - [[Atlas and fleet]]
 - [[Recording and replay]]
@@ -13,6 +14,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.2)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.1.0-beta.3.preview.3)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)
