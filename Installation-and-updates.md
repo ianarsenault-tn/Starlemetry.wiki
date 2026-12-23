@@ -1,6 +1,6 @@
-## Download Starlemetry 0.10 for Windows
+## Download Starlemetry 0.11 for Windows
 
-**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.10) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
+**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.11/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.11/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.11) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
 
 Starlemetry is a portable Windows application. The ZIP contains the launcher, runtime, model library and offline guide. The source archives on GitHub omit the application binaries and models.
 
@@ -20,9 +20,11 @@ Starlemetry is a portable Windows application. The ZIP contains the launcher, ru
 4. Move the dashboard to your chosen screen and press **F** for full screen. Select **Fleet** to browse ships and vehicles. Choose **Edit layout** to pin readings for the selected model, or go straight to **Connect**.
 5. Follow [[Connecting to Star Citizen]] for live data. **Flight settings → Open the user guide** works offline too.
 
-![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/first-launch.jpg)
+![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/first-launch.jpg)
 
-For a second display on a phone or tablet, choose **Flight settings → Pair device**. Follow [[Vehicle MFD and device pairing]] first. You only install Starlemetry on the PC. When upgrading from 0.9, pair once with **Remember this device** checked and bookmark the display in the same browser.
+On iPhone, Safari may warn about the certificate created by your gaming PC. [Check the local connection](https://github.com/ianarsenault-tn/Starlemetry/wiki/Vehicle-MFD-and-device-pairing#safari-on-iphone) before entering a code.
+
+For a second display on a phone or tablet, choose **Flight settings → Pair device**. Follow [[Vehicle MFD and device pairing]] first. You only install Starlemetry on the PC. When upgrading from 0.10, reload the MFD bookmark in the same browser to get the new icons. For a new pairing, leave **Remember this device** checked.
 
 ### Verify your download
 
@@ -32,7 +34,7 @@ The Windows launcher is unsigned. Follow your Windows security policy. To check 
 (Get-FileHash .\Starlemetry-Windows-x64.zip -Algorithm SHA256).Hash
 ```
 
-Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.10 only**, the SHA-256 is `82abc03e7bf6fd4480c719e62a3c43668f6a16248f6537fd7902dc51e61aa330`.
+Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.11 only**, the SHA-256 is `98f78218c9543e05cbf4dc5b1a1054894ebb8dbb257682a11ed16cbfcc0df1e1`.
 
 ### Update or uninstall
 

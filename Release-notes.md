@@ -1,8 +1,23 @@
-## Starlemetry 0.10 for Windows
+## Starlemetry 0.11 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.10) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.11/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.11) · [[Installation and updates]]
 
 The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.11 · Animated MFD controls
+
+![Landscape MFD with the gear down and lights on, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/mfd-lights.jpg)
+
+- **Watch the landing gear move.** The strut folds and extends as the game reports gear travel. The button waits for movement to finish before accepting another tap.
+- **Check the lights at a glance.** The icon glows when the exterior lights are on. The door panels, lock and speed limiter also follow telemetry, including changes made from the cockpit.
+- **See when a command is accepted.** A radar sweep, docking clamps or a radio pulse acknowledge the request. Check the game for the outcome.
+- **Keep your layout.** The 26 built-in actions have distinct icons that follow your button assignments on the PC and paired displays. For static indicators, choose **Minimal** on the PC or turn on reduced motion on your phone.
+
+**Updating from 0.10.** Choose **Exit** or **Save & exit** in your old dashboard. Extract the new ZIP into a fresh folder, run **Starlemetry.exe** beside **Resources** and connect locally on the PC. Your existing vehicle layouts and saved flights stay on this PC.
+
+**On a paired phone**, reload the MFD bookmark in the same browser. If you need to pair, open **Flight settings → Pair device** and leave **Remember this device** selected. To send commands, enable **Game Telemetry Actions** in the game and **Allow game controls** on the PC before pairing. Safari may warn about the local certificate. [Verify the connection](https://github.com/ianarsenault-tn/Starlemetry/wiki/Vehicle-MFD-and-device-pairing#safari-on-iphone) before entering a code. Choose **Unlock live** when ready.
+
+See [[Vehicle MFD and device pairing]] for setup and troubleshooting.
 
 ## Version 0.10 · Remembered displays, landing gear and flight recording
 

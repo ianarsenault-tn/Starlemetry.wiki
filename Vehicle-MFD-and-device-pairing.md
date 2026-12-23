@@ -1,12 +1,27 @@
 ## Use the vehicle MFD
 
-![Vehicle MFD with an Anvil Carrack and simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/touch-mfd.jpg)
+![Vehicle MFD with an Anvil Carrack and simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/touch-mfd.jpg)
 
 Press **V** or choose **Flight settings → Controls → Vehicle MFD**. The Action Deck also has a Vehicle MFD button. The display shows heading, speed, radar altitude, vertical speed, shields, hull and fuel when available. On ground vehicles it shows km/h, door and lock states and boost. A dash means the game has not supplied that reading.
 
+### Reading the animated controls
+
+![Landscape MFD with the gear down and lights on, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/mfd-lights.jpg)
+
+The gear and lights follow the game while the MFD is locked. You can check them with the in-game controls before enabling commands on your phone.
+
+- **Watch the landing gear move.** The strut folds and extends as the game reports gear travel. The button waits for movement to finish before accepting another tap.
+- **Check the lights at a glance.** The icon glows when the exterior lights are on. The door panels, lock and speed limiter also follow telemetry, including changes made from the cockpit.
+- **See when a command is accepted.** A radar sweep, docking clamps or a radio pulse acknowledge the request. Check the game for the outcome.
+- **Keep your layout.** The 26 built-in actions have distinct icons that follow your button assignments on the PC and paired displays. For static indicators, choose **Minimal** on the PC or turn on reduced motion on your phone.
+
+If the icons still look like the previous version, check that Flight settings shows **0.11** on the PC. Reload the MFD in the paired browser and check your motion settings. Keep the browser's site data so it remembers your pairing.
+
+### Cockpit mode and button layout
+
 For larger touch targets, press the four corners icon in the MFD header. **Cockpit mode** hides layout editing and uses full screen when the browser permits it. The lock indicator remains visible. Tap the inward corners to leave cockpit mode before editing. On a phone, the monitor and shield icons switch between the vehicle and combat views.
 
-![Cockpit mode on a paired display with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/cockpit-mode.jpg)
+![Cockpit mode on a paired display with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/cockpit-mode.jpg)
 
 1. Check the vehicle name and lock indicator. **Landing gear** toggles up and down. For separate buttons, assign **Deploy gear** and **Retract gear** when the seat offers them. The gear control waits for movement to finish.
 2. Choose **Edit layout**. Editing locks live commands. **All vehicles** sets your default. When Star Citizen identifies your vehicle, choose its class under **Save layout for** to make an override for that model.
@@ -16,7 +31,7 @@ For larger touch targets, press the four corners icon in the MFD header. **Cockp
 
 For live input, follow the [Action Deck setup](https://github.com/ianarsenault-tn/Starlemetry/wiki/Action-Deck-and-sharing). Check the active vehicle, choose **Unlock live**, then tap a button once. **A tap sends the command immediately.** Some commands, including eject and power off, require confirmation. Unavailable buttons cannot send anything. Only one control panel can have permission at a time. A menu, seat change or lost signal invalidates live controls. Check the game before repeating a command.
 
-![Customizing the Carrack sensor ping button in the MFD editor](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/mfd-layout.jpg)
+![Customizing the Carrack sensor ping button in the MFD editor](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/mfd-layout.jpg)
 
 Press **C** or choose the shield icon for [[Combat and power]]. Select the sun on a paired device to cycle through 100%, 70% and 50% brightness during this session.
 
@@ -25,7 +40,7 @@ Press **C** or choose the shield icon for [[Combat and power]]. Select the sun o
 1. Leave Starlemetry running on the gaming PC. Connect both devices to the same trusted home network. Leave Star Citizen on **Local Only**. Keep the game passphrase on the PC.
 2. On the PC, open **Flight settings → Pair device** and select your home network. Leave **Remember this device** checked to reconnect when Starlemetry starts. Leave **Allow game controls** off for telemetry and layout editing, or turn it on to allow live commands.
 3. Choose **Start pairing**. If Windows asks for network permission, restrict it to your private home network. Scan the QR with your camera or open the displayed HTTPS address in your browser. The QR contains only the address.
-4. The PC creates a local certificate. If Safari cannot verify the connection, stop. The certificate fingerprint is under **Local HTTPS certificate**. The public download site and this local display use different certificates.
+4. If your browser shows a certificate warning, [check the connection](#safari-on-iphone) before entering the code.
 5. Enter the eight-digit code within five minutes. Bookmark the page in your regular browser. One browser can pair at a time. Open the bookmark to reconnect. Controls start locked. Choose **Unlock live** only when ready to send commands.
 6. On the PC, use **Flight settings → Sharing on → Pause sharing** to stop access without forgetting the device. **Resume** restores access. **Unpair** removes access and requires a new code next time.
 
@@ -33,12 +48,24 @@ Press **C** or choose the shield icon for [[Combat and power]]. Select the sun o
 
 If the page cannot load, check that the PC address is for your home network, both devices share the same subnet and the router allows devices to reach one another. Guest Wi-Fi often isolates devices. Keep the port private. Do not enable router port forwarding.
 
-<img src="https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/mfd-phone.jpg" width="300" alt="Anvil Carrack touchscreen MFD with simulated readings on a phone">
+<img src="https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/mfd-phone.jpg" width="300" alt="Anvil Carrack touchscreen MFD with simulated readings on a phone">
+
+### Safari on iPhone
+
+**If Safari warns that the connection is not private**, the MFD page is hosted by Starlemetry on your gaming PC. Starlemetry creates its own HTTPS certificate. Safari does not automatically trust that certificate, so you may see this warning even on home Wi-Fi. Remembering a device does not remove the warning.
+
+1. Start pairing yourself on the PC. Keep both devices on your trusted home network. Scan the QR code directly from your PC.
+2. Check the full HTTPS address on the iPhone against the one beside the QR code, including the numbers after the colon.
+3. On the PC, expand **Local HTTPS certificate**. If Safari offers certificate details, compare its full **SHA-256 fingerprint** with the one on the PC. Ignore spaces, colons and letter case. Every digit and letter must match.
+4. If the only warning is about trust and both the address and fingerprint match, you have verified the PC's certificate. You can continue to that page if Safari offers the option. Enter only the eight-digit pairing code. Keep the game passphrase on the PC.
+5. If the fingerprint is missing, anything differs, or Safari blocks access, stop and use **V** on the PC. A local address alone cannot verify the server. Leave Safari's security settings enabled and never install a certificate profile to pair.
+
+[How Safari checks certificates](https://support.apple.com/guide/iphone/iph1b914c6d4/ios)
 
 ### If the device cannot connect
 
 - **The phone cannot open the page.** Choose the physical Ethernet or Wi-Fi adapter on the PC. Avoid virtual machine adapters. Confirm that the PC and the phone share a subnet. If Windows flags a network as Public, use a trusted private network for this feature. Do not disable the firewall.
-- **The certificate cannot be verified.** Stop pairing. The PC MFD works without sharing. Never install an unfamiliar root certificate to connect.
+- **You can't check the certificate or the details differ.** Stop pairing and press **V** on the PC to use the MFD without sharing. See [Safari on iPhone](#safari-on-iphone) for what to check.
 - **The code has expired.** Start a fresh pairing after five minutes or five incorrect attempts.
 - **The keys are unavailable.** Check the permission on the PC, enable Game Telemetry Actions in the game and return to your character. Choose Unlock live on the intended control surface.
 - **The phone has disconnected.** Check that the PC launcher is running. If sharing is paused, choose **Resume** on the PC. Reopen the bookmark in the paired browser. If the address changed or site data was cleared, unpair and pair again.

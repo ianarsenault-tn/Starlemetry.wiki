@@ -1,15 +1,19 @@
 **Starlemetry** puts Star Citizen telemetry on a second screen. It runs on your Windows gaming PC, uses the official telemetry stream and starts with game controls locked.
 
-[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.10/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.10) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
+[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.11/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.11) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 
-![Combat and power on an RSI Perseus with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.10/docs/screenshots/combat-power.jpg)
+![Landscape MFD with the gear down and lights on, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/mfd-lights.jpg)
 
-## New in version 0.10
+## New in version 0.11
 
-- **Remember a display.** Pair your phone or tablet once and bookmark the MFD. **Pause sharing** keeps the pairing. **Unpair** removes it. See [[Vehicle MFD and device pairing]].
-- **Landing gear.** Tap to lower the gear, wait for it to finish moving and tap again to raise it. Check the game before repeating a command. See [[Action Deck and sharing]].
-- **Record and replay.** Choose **Record** in the header or press **Shift+R**. Use the same shortcut to stop and save. Press **L** to open [Saved flights](https://github.com/ianarsenault-tn/Starlemetry/wiki/Recording-and-replay).
-- **Live controls only.** Commands start locked and replay is read-only.
+- **Watch the landing gear move.** The strut folds and extends as the game reports gear travel. The button waits for movement to finish before accepting another tap.
+- **Check the lights at a glance.** The icon glows when the exterior lights are on. The door panels, lock and speed limiter also follow telemetry, including changes made from the cockpit.
+- **See when a command is accepted.** A radar sweep, docking clamps or a radio pulse acknowledge the request. Check the game for the outcome.
+- **Keep your layout.** The 26 built-in actions have distinct icons that follow your button assignments on the PC and paired displays. For static indicators, choose **Minimal** on the PC or turn on reduced motion on your phone.
+
+Open the MFD with **V** or reload your saved bookmark on a paired phone. See [[Vehicle MFD and device pairing]] and [[Release notes]].
+
+**iPhone users.** Safari may show a privacy warning for the local MFD. [How to verify the connection](https://github.com/ianarsenault-tn/Starlemetry/wiki/Vehicle-MFD-and-device-pairing#safari-on-iphone).
 
 ## Flight instruments
 
@@ -54,7 +58,7 @@ Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your
 | Capture a session and review a landing | [[Recording and replay]] |
 | Investigate missing readings or a blank model | [[Diagnostics and troubleshooting]] |
 | Find local files and understand data handling | [[Privacy and storage]] |
-| Explore Starlemetry 0.10 | [[Release notes]] |
+| Explore Starlemetry 0.11 | [[Release notes]] |
 | Build from source or report an issue | [[Development and SDK]] |
 
-This wiki describes **Starlemetry 0.10 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+This wiki describes **Starlemetry 0.11 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
