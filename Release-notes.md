@@ -1,8 +1,26 @@
-## Starlemetry 0.12 for Windows
+## Starlemetry 0.13 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.12/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13) · [[Installation and updates]]
 
 The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.13 · Mobile Star Map
+
+![Wiley Flats on the paired Star Map with a gold device waypoint and simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mobile-map-wide.jpg)
+
+**Explore the Star Map from your phone or tablet.** Tap **Star map** from Combat or the MFD. Search for **Wiley Flats** on Wala, follow a quantum target or set a separate waypoint on your display. Drag to rotate and pinch to zoom. The map works in View only.
+
+**Switch views in one tap.** Choose Flight for larger gauges or jump directly to MFD, Combat or Star map. The PC also has a Deck shortcut. The chevron collapses the bar and your browser remembers the setting.
+
+**Change permissions without pairing again.** Tap **View only** for setup help. On the PC, choose **Flight settings → Sharing on → Allow game controls**. Enable **Game Telemetry Actions** in Star Citizen and tap **Unlock live** when ready. Turning permission off locks the phone immediately.
+
+**Already paired through Starlemetry.com?** Launch 0.13 on your PC and keep its dashboard open. Reload [mfd.starlemetry.com](https://mfd.starlemetry.com/) in the same browser. Keep your saved site data.
+
+**Recording toolbar.** The recording clock and navigation shortcuts leave room for Exit on narrower desktop displays.
+
+See [[Star map and navigation]] and [[Vehicle MFD and device pairing]].
+
+**Version 0.13 ZIP SHA-256** `7a19283a117fe92af14fc273ccdb14a68805c96a8035d4534d67baef0ad35f15`
 
 ## Version 0.12 · Direct MFD pairing
 

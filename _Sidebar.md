@@ -7,6 +7,7 @@
 - [[Combat and power]]
 - [[Flight settings]]
 - [[Vehicle MFD and device pairing]]
+- [Enable phone controls](https://github.com/ianarsenault-tn/Starlemetry/wiki/Vehicle-MFD-and-device-pairing#enable-or-disable-phone-controls)
 - [[Action Deck and sharing]]
 - [[Instruments and ship layouts]]
 - [[Atlas and fleet]]
@@ -18,6 +19,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)

@@ -1,12 +1,14 @@
 ## Use the vehicle MFD
 
-![Vehicle MFD with an Anvil Carrack and simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/touch-mfd.jpg)
+[Enable controls](#enable-or-disable-phone-controls) · [Mobile Star Map](#navigate-on-a-phone-or-tablet) · [First pairing](#pair-a-phone-or-tablet) · [Safari](#safari-on-iphone)
+
+![Vehicle MFD with an Anvil Carrack and simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/touch-mfd.jpg)
 
 Press **V** or choose **Flight settings → Controls → Vehicle MFD**. The Action Deck also has a Vehicle MFD button. The display shows heading, speed, radar altitude, vertical speed, shields, hull and fuel when available. On ground vehicles it shows km/h, door and lock states and boost. A dash means the game has not supplied that reading.
 
 ### Reading the animated controls
 
-![Landscape MFD with the gear down and lights on, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-lights.jpg)
+![Landscape MFD with the gear down and lights on, using simulated telemetry](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mfd-lights.jpg)
 
 The gear and lights follow the game while the MFD is locked. You can check them with the in-game controls before enabling commands on your phone.
 
@@ -15,13 +17,13 @@ The gear and lights follow the game while the MFD is locked. You can check them 
 - **See when a command is accepted.** A radar sweep, docking clamps or a radio pulse acknowledge the request. Check the game for the outcome.
 - **Keep your layout.** The 26 built-in actions have distinct icons that follow your button assignments on the PC and paired displays. For static indicators, choose **Minimal** on the PC or turn on reduced motion on your phone.
 
-If the icons still look like the previous version, check that Flight settings shows **0.12** on the PC. Reload the MFD in the paired browser and check your motion settings. Keep the browser's site data so it remembers your pairing.
+If the icons still look like the previous version, check that Flight settings shows **0.13** on the PC. Reload the MFD in the paired browser and check your motion settings. Keep the browser's site data so it remembers your pairing.
 
 ### Cockpit mode and button layout
 
-For larger touch targets, press the four corners icon in the MFD header. **Cockpit mode** hides layout editing and uses full screen when the browser permits it. The lock indicator remains visible. Tap the inward corners to leave cockpit mode before editing. On a phone, the monitor and shield icons switch between the vehicle and combat views.
+For larger touch targets, press the four corners icon in the MFD header. **Cockpit mode** hides layout editing and uses full screen when the browser permits it. The lock indicator remains visible. Tap the inward corners to leave cockpit mode before editing. Use the top bar to move between Flight, MFD, Combat and Star map. Tap the chevron to collapse it.
 
-![Cockpit mode on a paired display with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/cockpit-mode.jpg)
+![Cockpit mode on a paired display with simulated readings](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/cockpit-mode.jpg)
 
 1. Check the vehicle name and lock indicator. **Landing gear** toggles up and down. For separate buttons, assign **Deploy gear** and **Retract gear** when the seat offers them. The gear control waits for movement to finish.
 2. Choose **Edit layout**. Editing locks live commands. **All vehicles** sets your default. When Star Citizen identifies your vehicle, choose its class under **Save layout for** to make an override for that model.
@@ -31,13 +33,13 @@ For larger touch targets, press the four corners icon in the MFD header. **Cockp
 
 For live input, follow the [Action Deck setup](https://github.com/ianarsenault-tn/Starlemetry/wiki/Action-Deck-and-sharing). Check the active vehicle, choose **Unlock live**, then tap a button once. **A tap sends the command immediately.** Some commands, including eject and power off, require confirmation. Unavailable buttons cannot send anything. Only one control panel can have permission at a time. A menu, seat change or lost signal invalidates live controls. Check the game before repeating a command.
 
-![Customizing the Carrack sensor ping button in the MFD editor](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-layout.jpg)
+![Customizing the Carrack sensor ping button in the MFD editor](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mfd-layout.jpg)
 
 Press **C** or choose the shield icon for [[Combat and power]]. Select the sun on a paired device to cycle through 100%, 70% and 50% brightness during this session.
 
 ## Pair a phone or tablet
 
-![New pairing settings in the simulator. Select your own Ethernet or Wi-Fi adapter.](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-pairing.jpg)
+![New pairing settings in the simulator. Select your own Ethernet or Wi-Fi adapter.](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mfd-pairing.jpg)
 
 1. Leave Starlemetry running on the gaming PC. Connect both devices to the same trusted home network. Leave Star Citizen on **Local Only**. Keep the game passphrase on the PC.
 2. Open **Flight settings → Pair device** on the PC. Choose **Starlemetry.com** and the PC adapter connected to your home router. Leave **Remember this device** checked to reconnect later. **Allow game controls** is optional and off by default. If you already paired with an IP address, select **Sharing on → Unpair** first. Your button layouts stay on the PC.
@@ -46,7 +48,22 @@ Press **C** or choose the shield icon for [[Combat and power]]. Select the sun o
 5. Enter the eight-digit code within five minutes. Bookmark the page in your regular browser. One browser can pair at a time. Open the bookmark to reconnect. Controls start locked. Choose **Unlock live** only when ready to send commands.
 6. On the PC, use **Flight settings → Sharing on → Pause sharing** to stop access without forgetting the device. **Resume** restores access. **Unpair** removes access and requires a new code next time.
 
-**How it connects.** Starting or reconnecting needs internet access. Cloudflare serves the MFD and passes encrypted connection details between browsers. It can see connection metadata such as IP addresses, timing and a random room identifier. The pairing code, vehicle readings, layouts and commands travel directly over the encrypted WebRTC connection. There is no cloud relay for gameplay. If the internet drops after pairing, keep both tabs open. Reloading requires internet access again.
+### Enable or disable phone controls
+
+Tap **View only** on the phone for instructions. Pairing gives you instruments, layout editing and map access. The PC decides whether the phone can send commands.
+
+1. On the PC, choose **Flight settings → Sharing on**. Turn on **Allow game controls**. If sharing is paused, open **Paired device** and choose **Resume**. No new pairing code is needed.
+2. In Star Citizen, go to **Options → Comms, FOIP, VR & Head Tracking** and set **Game Telemetry Actions** to **Yes**. Close the game menu and return to your seat.
+3. On the phone, choose **MFD** or **Combat**. Tap **Refresh** if shown, then **Unlock live**. Unlocking transfers command access from the previous display. Opening Flight or the map locks phone controls again.
+4. To stop commands, turn off **Allow game controls** on the PC. A remembered device keeps this permission setting between sessions. It always reconnects locked.
+
+### Navigate on a phone or tablet
+
+![Wiley Flats on the paired Star Map with the device waypoint highlighted](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mobile-map-wide.jpg)
+
+Choose **Flight** for larger instruments or **Star map** for the interactive map. Drag to rotate, pinch to zoom and tap a world or station to inspect it. In portrait orientation, use **Browse** or tap the search field to open the directory. Select **POIs** to read about a site. **Set waypoint** places a pin on this device until you clear it or reload. It does not change the PC waypoint or your in-game route. Use the arrow icon to follow a recognized location or quantum target.
+
+**How it connects.** Starting or reconnecting needs internet access. Cloudflare serves the interface and passes encrypted connection details between browsers. It can see connection metadata such as IP addresses, timing and a random room identifier. The pairing code, vehicle readings, layouts, models and commands travel directly over the encrypted WebRTC connection. While the map is open, the PC shares recognized map locations and quantum targets with available travel estimates. The first time you open the web map it downloads the viewer and directory. Reloading the page requires internet access again.
 
 **Reconnecting.** Open [mfd.starlemetry.com](https://mfd.starlemetry.com/) in the same browser. The PC stores the pairing under your Windows account and the phone uses site storage. Clearing website data, using Private Browsing or changing the PC address can require pairing again. If the phone waits for the PC, check that the dashboard is open, sharing is enabled and both devices are on the same home network. Guest networks, VPNs and firewalls can block direct connections. Never forward ports.
 
@@ -70,7 +87,7 @@ Select **Offline · Local certificate** before starting pairing to use the origi
 
 If the page cannot load, check that the PC address is for your home network, both devices share the same subnet and the router allows devices to reach one another. Guest Wi-Fi often isolates devices. Keep the port private. Do not enable router port forwarding.
 
-<img src="https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-phone.jpg" width="300" alt="Anvil Carrack touchscreen MFD with simulated readings on a phone">
+<img src="https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mfd-phone.jpg" width="300" alt="Anvil Carrack touchscreen MFD with simulated readings on a phone">
 
 ### If the device cannot connect
 

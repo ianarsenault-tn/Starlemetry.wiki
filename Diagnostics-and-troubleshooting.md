@@ -1,3 +1,10 @@
+## Paired display
+
+- **View only appears on the phone.** Tap the badge for instructions. On the PC, choose **Flight settings → Sharing on → Allow game controls**. If sharing is paused, choose **Paired device → Resume**. Keep the existing pairing.
+- **Controls are locked.** Turn on **Game Telemetry Actions** under **Options → Comms, FOIP, VR & Head Tracking** in Star Citizen. Close the game menu, return to your seat and choose **Refresh** if shown, then **Unlock live**. A reconnect or a visit to Flight or Star map locks commands again.
+- **The Star map button is missing.** Expand the navigation bar. Verify that Flight settings shows 0.13 on the PC. Reload the display in the same paired browser. An older PC can still share its MFD but cannot supply the mobile map.
+- **The map cannot load.** Keep the PC dashboard open. The hosted page needs internet access for the first map download. Check the local network connection and try again. You can still use the other views.
+
 ## Is the connection working?
 
 Press **D** in the dashboard. **Fresh frames** should increase. Stream rate measures new telemetry updates over two seconds. The game normally provides about 20 updates per second. This is separate from rendering FPS.
@@ -18,7 +25,7 @@ Press **D** in the dashboard. **Fresh frames** should increase. Stream rate meas
 | No tab or **Bridge offline** | Use the whole current address from the launcher window on the same PC. Restart the executable if the launcher has closed. |
 | **Waiting** | Start the game and check **Local Services Access → Local Only** and **Game Telemetry → Yes**. The launcher retries automatically. |
 | **Check key** | Copy the current Game Telemetry Passphrase. Regenerating it disconnects existing sessions. |
-| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.12/sdk/SDK_VERSION.md). |
+| Version mismatch | Compare your game build with the [release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13) and [SDK version](https://github.com/ianarsenault-tn/Starlemetry/blob/v0.13/sdk/SDK_VERSION.md). |
 | No ship instruments | Exit any active replay, take a pilot or driver seat and check the selected profile with **I**. A crew seat can have fewer readings. |
 | Empty readings | The seat, game version or debug settings may omit a channel. A dash may also mean an estimate needs a longer sample. |
 | Blank 3D view | Extract the entire ZIP, keep Resources next to the executable and verify WebGL 2 and browser graphics acceleration. |

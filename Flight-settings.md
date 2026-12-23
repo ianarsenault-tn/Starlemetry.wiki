@@ -1,3 +1,5 @@
+The instrument bar switches directly between **Flight**, **MFD**, **Combat**, **Star map** and **Deck**. The chevron collapses or expands it. When a display is paired, choose **Sharing on** to change its control permission. See [[Vehicle MFD and device pairing]].
+
 Open **Flight settings** with the sliders icon. Select a section or focus its tab and use the arrow keys. Pairing, sharing and the guide are reachable from any section.
 
 - **Flight** includes instrument layouts, descent alerts, altitude callouts, automatic combat view and recent touchdowns. Select **Play sample** to check the local voice or tone.
@@ -6,13 +8,13 @@ Open **Flight settings** with the sliders icon. Select a section or focus its ta
 - **Devices** manages the game connection and your paired display.
 - **Personalization** manages your public RSI profile and optional local portrait.
 
-![Flight settings and touchdown controls](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/settings.jpg)
+![Flight settings and touchdown controls](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/settings.jpg)
 
 **Night mode** starts at 65% brightness, with a darker palette. Day starts at 100%. Set either brightness between 40% and 100%. Starlemetry remembers both levels and which mode you used on this PC. Monitor settings stay unchanged.
 
 **Rendering quality** controls the 3D display. **Economy** reduces GPU use, **Balanced** is the default and **High** allows more detail on larger screens. This setting leaves telemetry and recording rates unchanged.
 
-![Display settings with brightness, animation and rendering quality](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/display-settings.jpg)
+![Display settings with brightness, animation and rendering quality](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/display-settings.jpg)
 
 With Starlemetry focused, **F** toggles full screen, **R** resets the camera, **Space** pauses animation, **I** opens instruments, **V** opens the Vehicle MFD, **C** opens Combat & power and **D** opens diagnostics. **Escape** closes a panel. Pausing motion leaves live telemetry running. Drag a model to rotate and scroll to zoom.
 

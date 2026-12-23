@@ -1,16 +1,20 @@
 **Starlemetry** puts Star Citizen telemetry on a second screen. It runs on your Windows gaming PC, uses the official telemetry stream and starts with game controls locked.
 
-[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.12/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
+[Download the Windows ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13) · [Join the discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 
-![New pairing settings in the simulator. Select your own Ethernet or Wi-Fi adapter.](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-pairing.jpg)
+## New in version 0.13
 
-## New in version 0.12
+| Find a site | Inspect a station | Enable controls |
+| --- | --- | --- |
+| ![Wiley Flats on Wala](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mobile-map.jpg) | ![Port Tressler on a phone](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mobile-station.jpg) | ![Steps to enable game controls](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/mobile-help.jpg) |
 
-**Pair an iPhone or tablet without installing a certificate.** In **Flight settings → Pair device**, choose **Starlemetry.com**, then select the Ethernet or Wi-Fi adapter connected to your home router. Choose **Start pairing** and scan the private QR code. Open [mfd.starlemetry.com](https://mfd.starlemetry.com/) in your regular browser, allow local network access if prompted and enter the eight digits from your PC.
+**Explore the Star Map from your phone or tablet.** Tap **Star map** from Combat or the MFD. Search for **Wiley Flats** on Wala, follow a quantum target or set a separate waypoint on your display. Drag to rotate and pinch to zoom. The map works in View only.
 
-Leave the PC dashboard tab open. Internet access is needed to load the display and introduce the browsers. Once connected, vehicle readings and commands travel directly over your home network. Game controls are optional and start locked.
+**Switch views in one tap.** Choose Flight for larger gauges or jump directly to MFD, Combat or Star map. The PC also has a Deck shortcut. The chevron collapses the bar and your browser remembers the setting.
 
-**Switching from 0.11 or earlier?** Your existing IP-address bookmark still uses the offline method. To switch, choose **Unpair** on the PC and scan the new invitation once. Leave **Remember this device** selected and bookmark the new MFD address in the same browser. Your button layouts stay saved.
+**Change permissions without pairing again.** Tap **View only** for setup help. On the PC, choose **Flight settings → Sharing on → Allow game controls**. Enable **Game Telemetry Actions** in Star Citizen and tap **Unlock live** when ready. Turning permission off locks the phone immediately.
+
+**Already paired through Starlemetry.com?** Launch 0.13 on your PC and keep its dashboard open. Reload [mfd.starlemetry.com](https://mfd.starlemetry.com/) in the same browser. Keep your saved site data.
 
 [[Vehicle MFD and device pairing]] · [[Release notes]] · [Patch history](https://starlemetry.com/#patch-notes)
 
@@ -57,7 +61,7 @@ Open **Fleet**, pick a ship or vehicle and select **Edit layout** to set up your
 | Capture a session and review a landing | [[Recording and replay]] |
 | Investigate missing readings or a blank model | [[Diagnostics and troubleshooting]] |
 | Find local files and understand data handling | [[Privacy and storage]] |
-| Explore Starlemetry 0.12 | [[Release notes]] |
+| Explore Starlemetry 0.13 | [[Release notes]] |
 | Build from source or report an issue | [[Development and SDK]] |
 
-This wiki describes **Starlemetry 0.12 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.
+This wiki describes **Starlemetry 0.13 for Windows** for Star Citizen Alpha 5.0.0. The [[Release notes]] page shows this build with simulated telemetry. Starlemetry is an independent, unofficial companion and is neither endorsed nor supported by Roberts Space Industries or Cloud Imperium Games.

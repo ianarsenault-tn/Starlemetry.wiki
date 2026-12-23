@@ -15,7 +15,7 @@ The player rebuilds views and events from samples, so you can inspect a flight w
 
 Open **Diagnostics → Flight debrief**. A live session summarizes its observed samples. A replay covers the whole recording. The panel shows airborne time, quantum travel, combat, fuel, landings and any driving, mining or salvage time observed. Shield and health totals count drops in percentage points, including losses after repairs or recharges. Gaps over one second are excluded.
 
-![Flight debrief with fuel use, combat losses, peak load and touchdown speed](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/debrief.jpg)
+![Flight debrief with fuel use, combat losses, peak load and touchdown speed](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/debrief.jpg)
 
 ## Limits and recovery
 

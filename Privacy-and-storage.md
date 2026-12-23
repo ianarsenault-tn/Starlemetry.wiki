@@ -35,3 +35,7 @@ The standalone development HTML preview uses browser storage. The launcher reads
 ## Sharing a download
 
 **Share Starlemetry** copies or shares the public website link. It leaves your passphrase, local dashboard URL, portrait, layouts and recordings on this PC. If you use **Share via…**, your system opens its share menu for you to choose a destination. See [[Action Deck and sharing]].
+
+## Paired navigation
+
+The hosted display downloads the map viewer and public directory on first use. The PC sends models directly to the paired browser. While the map is open, the display receives recognized locations and quantum targets with available travel estimates. Your device waypoint belongs to this session. Reloading clears it. The phone cannot grant itself game controls. Use **Flight settings → Sharing on** on the PC to change permission.
