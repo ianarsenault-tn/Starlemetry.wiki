@@ -9,7 +9,7 @@
 - **Remember a display.** Pair your phone or tablet once and bookmark the MFD. **Pause sharing** keeps the pairing. **Unpair** removes it. See [[Vehicle MFD and device pairing]].
 - **Landing gear.** Tap to lower the gear, wait for it to finish moving and tap again to raise it. Check the game before repeating a command. See [[Action Deck and sharing]].
 - **Record and replay.** Choose **Record** in the header or press **Shift+R**. Use the same shortcut to stop and save. Press **L** to open [Saved flights](https://github.com/ianarsenault-tn/Starlemetry/wiki/Recording-and-replay).
-- **Live controls only.** Commands start locked and replay is read-only. Explore simulated controls and the Stanton map in the [interactive console](https://ianarsenault-tn.github.io/Starlemetry/#console).
+- **Live controls only.** Commands start locked and replay is read-only.
 
 ## Flight instruments
 
