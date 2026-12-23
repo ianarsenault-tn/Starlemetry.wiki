@@ -18,6 +18,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.11)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)

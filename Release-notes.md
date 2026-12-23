@@ -1,8 +1,22 @@
-## Starlemetry 0.11 for Windows
+## Starlemetry 0.12 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.11/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.11) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.12/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.12) · [[Installation and updates]]
 
 The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.12 · Direct MFD pairing
+
+![New pairing settings in the simulator. Select your own Ethernet or Wi-Fi adapter.](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/mfd-pairing.jpg)
+
+**Pair an iPhone or tablet without installing a certificate.** In **Flight settings → Pair device**, choose **Starlemetry.com**, then select the Ethernet or Wi-Fi adapter connected to your home router. Choose **Start pairing** and scan the private QR code. Open [mfd.starlemetry.com](https://mfd.starlemetry.com/) in your regular browser, allow local network access if prompted and enter the eight digits from your PC.
+
+Leave the PC dashboard tab open. Internet access is needed to load the display and introduce the browsers. Once connected, vehicle readings and commands travel directly over your home network. Game controls are optional and start locked.
+
+**Switching from 0.11 or earlier?** Your existing IP-address bookmark still uses the offline method. To switch, choose **Unpair** on the PC and scan the new invitation once. Leave **Remember this device** selected and bookmark the new MFD address in the same browser. Your button layouts stay saved.
+
+The **Share Starlemetry** button now opens [starlemetry.com](https://starlemetry.com/). See [[Vehicle MFD and device pairing]] and [[Privacy and storage]] for connection details.
+
+**Version 0.12 ZIP SHA-256** `bfb77452c2d0a6f4e95210f8f189e02a02ece1166f2c81784c93187320051b0a`
 
 ## Version 0.11 · Animated MFD controls
 

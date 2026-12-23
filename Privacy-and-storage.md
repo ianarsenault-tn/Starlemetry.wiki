@@ -4,7 +4,9 @@ The Windows launcher serves the dashboard over **127.0.0.1** on a new port each 
 
 **Optional device pairing.** Only the PC dashboard can start sharing. The separate HTTPS display receives selected vehicle data, button layouts and, if allowed, access to the game action interface. The paired device can edit layouts. The PC keeps the passphrase, portrait, public profile, recording library and mission details. Choose **Pause sharing** to suspend access or **Unpair** to revoke it. Exiting stops the server. A remembered display can reconnect after restart unless sharing is paused. Do not share a screenshot of a live pairing code.
 
-**Remembered display.** The PC stores a verifier, its local HTTPS certificate and the selected network and permissions under your Windows account. The browser stores a secure, HTTP-only cookie. The display starts locked on reconnection. If you clear site data or switch browsers, follow [[Vehicle MFD and device pairing]] to pair again.
+**Starlemetry.com pairing.** Cloudflare hosts the MFD and passes encrypted WebRTC connection details between browsers. The service sees connection metadata such as IP addresses, timing and a random room identifier. The private invitation is in the QR fragment. Keep it private. The browsers close the signaling sockets after establishing a direct channel. The PIN, vehicle data, layout edits and game commands go over that encrypted channel.
+
+**Remembered display.** The PC protects your device settings and keys under your Windows account. The web MFD uses browser site storage. The offline method uses a PC certificate and a secure HTTP-only cookie. Both start locked on reconnection. Clearing site data, changing the PC address or switching browsers may require a fresh pairing. See [[Vehicle MFD and device pairing]].
 
 **Public profile lookup.** Choosing **Load profile** sends the entered citizen handle to the RSI website. The lookup does not use login credentials. Choose **Remove profile** to clear the saved snapshot.
 

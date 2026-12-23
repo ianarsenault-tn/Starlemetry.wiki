@@ -1,6 +1,6 @@
 ## Use the action deck
 
-![The Action Deck shows how to connect to Star Citizen before your first command](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/action-setup.jpg)
+![The Action Deck shows how to connect to Star Citizen before your first command](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/action-setup.jpg)
 
 1. In Star Citizen, open **Options → Comms, FOIP, VR & Head Tracking**. Set **Local Services Access** to **Local Only** and both **Game Telemetry** and **Game Telemetry Actions** to **Yes**. Close the game menu and return to your character.
 2. Press **A** in Starlemetry or select the four-square icon. If prompted, choose **Connect locally** and enter the game telemetry passphrase. Use **Check again** after correcting a setting. When connected, the locked deck shows the non-combat actions reported by the [official SDK](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/#game-actions). Opening it sends no command.
@@ -12,11 +12,11 @@
 
 **Landing gear** toggles up and down on supported seats. If your seat reports separate actions, you can also assign **Deploy gear** and **Retract gear**. Wait for the gear to finish moving. Live actions are disabled during replay.
 
-![Landing gear selected in the locked Action Deck](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/action-deck.jpg)
+![Landing gear selected in the locked Action Deck](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/action-deck.jpg)
 
 ## Share Starlemetry
 
-![The sharing panel in Flight settings with the public download link](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.11/docs/screenshots/share.jpg)
+![The sharing panel in Flight settings with the public download link](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.12/docs/screenshots/share.jpg)
 
 Open **Flight settings → Share Starlemetry** beside the user guide. Choose **Preview** to see the download and setup page, **Copy link** to paste it into a chat, or **Share via…** to choose a sharing app if your browser supports it. If clipboard access is blocked, press **Ctrl+C** on the selected link. Sharing uses the public website. Your local dashboard address, passphrase, portrait, layouts and recordings stay private.
 
@@ -26,7 +26,7 @@ Open **Flight settings → Share Starlemetry** beside the user guide. Choose **P
 - Exit any replay and reconnect to your character. If the deck stays locked, see [[Diagnostics and troubleshooting]].
 - If a favorite disappears, check **Unavailable favorites**. The list changes with the game version and available actions.
 - **Game Telemetry Debug Info** supplies performance readings independently of the Action Deck.
-- If a friend needs help getting started, send the [download and setup page](https://ianarsenault-tn.github.io/Starlemetry/) or point them to [[Installation and updates]].
+- If a friend needs help getting started, send the [download and setup page](https://starlemetry.com/) or point them to [[Installation and updates]].
 
 
 ## Touchscreen controls
