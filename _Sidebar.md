@@ -1,5 +1,7 @@
 ### [[Starlemetry|Home]]
 
+[Search the user guide](https://starlemetry.com/guide/) · [Patch notes](https://starlemetry.com/patch-notes/)
+
 - [[Installation and updates]]
 - [[Connecting to Star Citizen]]
 - [[Star map and navigation]]
@@ -19,6 +21,6 @@
 
 ### Community
 
-- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13)
+- [Windows download](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13.1)
 - [Discussion](https://github.com/ianarsenault-tn/Starlemetry/discussions/3)
 - [Bug reports](https://github.com/ianarsenault-tn/Starlemetry/issues)

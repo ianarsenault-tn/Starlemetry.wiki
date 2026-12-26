@@ -1,6 +1,6 @@
-## Download Starlemetry 0.13 for Windows
+## Download Starlemetry 0.13.1 for Windows
 
-**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
+**[Download Starlemetry-Windows-x64.zip](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13.1/Starlemetry-Windows-x64.zip)** · [SHA-256 checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13.1/Starlemetry-Windows-x64.zip.sha256) · [Release notes](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13.1) · [All releases](https://github.com/ianarsenault-tn/Starlemetry/releases)
 
 Starlemetry is a portable Windows application. The ZIP contains the launcher, runtime, model library and offline guide. The source archives on GitHub omit the application binaries and models.
 
@@ -20,7 +20,7 @@ Starlemetry is a portable Windows application. The ZIP contains the launcher, ru
 4. Move the dashboard to your chosen screen and press **F** for full screen. Select **Fleet** to browse ships and vehicles. Choose **Edit layout** to pin readings for the selected model, or go straight to **Connect**.
 5. Follow [[Connecting to Star Citizen]] for live data. **Flight settings → Open the user guide** works offline too.
 
-![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13/docs/screenshots/first-launch.jpg)
+![The atlas at first launch](https://raw.githubusercontent.com/ianarsenault-tn/Starlemetry/v0.13.1/docs/screenshots/first-launch.jpg)
 
 **Pair an iPhone or tablet without installing a certificate.** In **Flight settings → Pair device**, choose **Starlemetry.com**, then select the Ethernet or Wi-Fi adapter connected to your home router. Choose **Start pairing** and scan the private QR code. Open [mfd.starlemetry.com](https://mfd.starlemetry.com/) in your regular browser, allow local network access if prompted and enter the eight digits from your PC.
 
@@ -38,12 +38,12 @@ The Windows launcher is unsigned. Follow your Windows security policy. To check 
 (Get-FileHash .\Starlemetry-Windows-x64.zip -Algorithm SHA256).Hash
 ```
 
-Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.13 only**, the SHA-256 is `7a19283a117fe92af14fc273ccdb14a68805c96a8035d4534d67baef0ad35f15`.
+Compare all 64 characters with the checksum on the same release. If they differ, discard the ZIP and download a fresh copy. For **Starlemetry 0.13.1 only**, the SHA-256 is `7a19283a117fe92af14fc273ccdb14a68805c96a8035d4534d67baef0ad35f15`.
 
 ### Update or uninstall
 
 Stop any recording and exit the old launcher. If an earlier build has no Exit button, use **Ctrl+C** in its window after saving. Extract the new ZIP into a **fresh folder**. Launch it and check the number at the top of **Flight settings**. Confirm that your layouts load before retiring the old copy. Mixing Resources from different releases can break models.
 
-If you paired through Starlemetry.com with 0.12, keep the PC dashboard open and reload [mfd.starlemetry.com](https://mfd.starlemetry.com/) in your paired browser. Keep website data so your device remembers the connection. See [[Vehicle MFD and device pairing]].
+If you already paired through Starlemetry.com, keep the PC dashboard open and reload [mfd.starlemetry.com](https://mfd.starlemetry.com/) in your paired browser. Keep website data so your device remembers the connection. See [[Vehicle MFD and device pairing]].
 
 To uninstall, exit the launcher and remove the application directory. Layouts and recordings remain in the separate [local data folder](https://github.com/ianarsenault-tn/Starlemetry/wiki/Privacy-and-storage).

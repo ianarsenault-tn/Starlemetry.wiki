@@ -1,8 +1,22 @@
-## Starlemetry 0.13 for Windows
+## Starlemetry 0.13.1 for Windows
 
-[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13) · [[Installation and updates]]
+[Download the ZIP](https://github.com/ianarsenault-tn/Starlemetry/releases/download/v0.13.1/Starlemetry-Windows-x64.zip) · [Release notes and checksum](https://github.com/ianarsenault-tn/Starlemetry/releases/tag/v0.13.1) · [[Installation and updates]]
 
 The images below show the corresponding releases with simulated readings. On a desktop, move the pointer to the top of the dashboard for secondary controls or above the instrument strip for manual views. Press **I** to change the six readings.
+
+## Version 0.13.1 · Faster mobile maps and pairing recovery
+
+**Reconnect from the same browser.** A brief interruption keeps the saved pairing. Open your bookmark and select **Try again** to reconnect sooner. Use **Forget this PC** to clear this browser’s record. To revoke access, use **Unpair** on the PC.
+
+**Faster mobile map.** The viewer and thumbnail directory load separately. Compressed transfers for all 205 stations were 30% smaller in local tests. All 452 original models and the animation tracks for all 32 mobile globes are unchanged. The phone clears its compressed model cache after a minute with the map closed.
+
+**Controls and reliability.** Reconnecting locks commands. A busy model request gets one retry. Game commands never retry automatically. The offline map viewer requires a paired session and malformed requests return a client error. RSI profile requests now identify the installed version.
+
+**Update from 0.13.** Use **Save & exit** if recording, or **Exit** otherwise. Extract the new Windows ZIP into a fresh folder, start **Starlemetry.exe** and keep the dashboard open. Reload [mfd.starlemetry.com](https://mfd.starlemetry.com/) in the same browser without clearing its site data.
+
+[Reconnect your phone](https://starlemetry.com/guide/#reconnect-a-device) · [Patch history](https://starlemetry.com/patch-notes/) · [[Installation and updates]]
+
+**Version 0.13.1 ZIP SHA-256** `f1ce79fe64edcd37d376a80ba0c22f4236f74cb60d8e981d420015cc62b5b225`
 
 ## Version 0.13 · Mobile Star Map
 

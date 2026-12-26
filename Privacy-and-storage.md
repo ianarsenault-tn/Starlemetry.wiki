@@ -39,3 +39,7 @@ The standalone development HTML preview uses browser storage. The launcher reads
 ## Paired navigation
 
 The hosted display downloads the map viewer and public directory on first use. The PC sends models directly to the paired browser. While the map is open, the display receives recognized locations and quantum targets with available travel estimates. Your device waypoint belongs to this session. Reloading clears it. The phone cannot grant itself game controls. Use **Flight settings → Sharing on** on the PC to change permission.
+
+### Saved pairing and public map files
+
+On the Starlemetry.com waiting screen, **Forget this PC** clears this browser’s saved pairing. To revoke access on the PC, use **Unpair**. The browser can cache the public viewer and thumbnail directory. The directory is the same for every visitor. Selected models, routes and flight readings travel directly over the paired connection.
